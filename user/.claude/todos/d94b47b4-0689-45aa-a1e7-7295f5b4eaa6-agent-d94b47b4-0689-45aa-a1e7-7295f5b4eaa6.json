@@ -1,0 +1,22 @@
+[
+  {
+    "content": "Mettre à jour CRITICAL_INFO.md avec l'état complet",
+    "status": "completed",
+    "id": "1"
+  },
+  {
+    "content": "Mettre à jour RECENT_UPDATES.md avec les derniers changements",
+    "status": "completed",
+    "id": "2"
+  },
+  {
+    "content": "Créer COMPLETE_STATE.md avec tout le contexte",
+    "status": "completed",
+    "id": "3"
+  },
+  {
+    "content": "Faire un commit git avec tous les changements",
+    "status": "completed",
+    "id": "4"
+  }
+]

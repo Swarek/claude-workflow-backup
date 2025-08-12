@@ -1,0 +1,32 @@
+[
+  {
+    "content": "Créer structure de base avec sections obligatoires",
+    "status": "completed",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Ajouter Stack Technique avec versions exactes",
+    "status": "completed",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Créer section Commandes Essentielles",
+    "status": "completed",
+    "priority": "high",
+    "id": "3"
+  },
+  {
+    "content": "Optimiser workflows et patterns",
+    "status": "completed",
+    "priority": "medium",
+    "id": "4"
+  },
+  {
+    "content": "Ajouter imports et vérifier taille finale",
+    "status": "completed",
+    "priority": "medium",
+    "id": "5"
+  }
+]

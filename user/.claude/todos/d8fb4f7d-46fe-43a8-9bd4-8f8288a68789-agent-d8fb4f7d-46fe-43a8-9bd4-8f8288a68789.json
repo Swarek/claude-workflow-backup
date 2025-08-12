@@ -1,0 +1,32 @@
+[
+  {
+    "content": "Créer les 4 channels Slack essentiels (#todos, #leads-crm, #reports)",
+    "status": "completed",
+    "id": "1"
+  },
+  {
+    "content": "Migrer les todos actuels vers Slack avec bon formatage",
+    "status": "completed",
+    "id": "2"
+  },
+  {
+    "content": "Créer message épinglé dans #todos avec priorités",
+    "status": "completed",
+    "id": "3"
+  },
+  {
+    "content": "Setup routine quotidienne automatique (9h et 18h)",
+    "status": "completed",
+    "id": "4"
+  },
+  {
+    "content": "Tester workflow complet avec un exemple",
+    "status": "completed",
+    "id": "5"
+  },
+  {
+    "content": "Créer agent slack-business-manager avec meta-agent",
+    "status": "completed",
+    "id": "6"
+  }
+]

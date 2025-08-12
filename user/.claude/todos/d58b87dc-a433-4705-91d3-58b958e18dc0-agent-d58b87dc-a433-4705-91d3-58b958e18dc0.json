@@ -1,0 +1,80 @@
+[
+  {
+    "content": "Analyser le contexte et l'état du projet General Space",
+    "status": "completed",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Préparer un rapport complet pour l'appel avec project-status-caller",
+    "status": "completed",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Lancer l'agent project-status-caller avec les informations du projet",
+    "status": "completed",
+    "priority": "high",
+    "id": "3"
+  },
+  {
+    "content": "Configurer voice-speaker pour communication vocale avec Mathis",
+    "status": "completed",
+    "priority": "high",
+    "id": "4"
+  },
+  {
+    "content": "Tester la sortie vocale avec un message de confirmation",
+    "status": "completed",
+    "priority": "high",
+    "id": "5"
+  },
+  {
+    "content": "Créer et diffuser le récap de l'après-midi via voice-speaker",
+    "status": "completed",
+    "priority": "high",
+    "id": "6"
+  },
+  {
+    "content": "Appeler Mathis pour discussion directe",
+    "status": "completed",
+    "priority": "high",
+    "id": "7"
+  },
+  {
+    "content": "Attendre la fin de l'appel et récupérer la transcription",
+    "status": "completed",
+    "priority": "high",
+    "id": "8"
+  },
+  {
+    "content": "Organiser la semaine à partir de lundi",
+    "status": "pending",
+    "priority": "medium",
+    "id": "9"
+  },
+  {
+    "content": "Améliorer le prompt de l'agent pour être plus motivant",
+    "status": "completed",
+    "priority": "high",
+    "id": "10"
+  },
+  {
+    "content": "Tester l'agent mis à jour avec le prompt hardcore",
+    "status": "completed",
+    "priority": "high",
+    "id": "11"
+  },
+  {
+    "content": "Créer guide voice-speaker avec config v3 pour tags émotionnels",
+    "status": "completed",
+    "priority": "high",
+    "id": "12"
+  },
+  {
+    "content": "Adapter voice-speaker pour v2.5 avec émotions naturelles",
+    "status": "completed",
+    "priority": "high",
+    "id": "13"
+  }
+]

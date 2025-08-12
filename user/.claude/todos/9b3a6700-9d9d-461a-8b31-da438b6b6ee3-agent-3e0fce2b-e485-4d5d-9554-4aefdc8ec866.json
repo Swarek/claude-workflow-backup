@@ -1,0 +1,62 @@
+[
+  {
+    "content": "Launch crypto-researcher agent for Bitcoin (BTC) comprehensive analysis in English",
+    "status": "completed",
+    "priority": "high",
+    "id": "btc-analysis"
+  },
+  {
+    "content": "Launch crypto-research agent for Ethereum (ETH) comprehensive analysis in French",
+    "status": "completed",
+    "priority": "high",
+    "id": "eth-analysis"
+  },
+  {
+    "content": "Launch crypto-researcher agent for Binance Coin (BNB) comprehensive analysis in English",
+    "status": "completed",
+    "priority": "high",
+    "id": "bnb-analysis"
+  },
+  {
+    "content": "Launch crypto-research agent for Solana (SOL) comprehensive analysis in French",
+    "status": "completed",
+    "priority": "high",
+    "id": "sol-analysis"
+  },
+  {
+    "content": "Launch crypto-researcher agent for Ripple (XRP) comprehensive analysis in English",
+    "status": "completed",
+    "priority": "high",
+    "id": "xrp-analysis"
+  },
+  {
+    "content": "Launch crypto-research agent for Cardano (ADA) comprehensive analysis in French",
+    "status": "completed",
+    "priority": "high",
+    "id": "ada-analysis"
+  },
+  {
+    "content": "Launch crypto-researcher agent for Dogecoin (DOGE) comprehensive analysis in English",
+    "status": "completed",
+    "priority": "high",
+    "id": "doge-analysis"
+  },
+  {
+    "content": "Launch crypto-research agent for Avalanche (AVAX) comprehensive analysis in French",
+    "status": "completed",
+    "priority": "high",
+    "id": "avax-analysis"
+  },
+  {
+    "content": "Launch crypto-researcher agent for Polkadot (DOT) comprehensive analysis in English",
+    "status": "completed",
+    "priority": "high",
+    "id": "dot-analysis"
+  },
+  {
+    "content": "Launch crypto-research agent for Polygon (MATIC) comprehensive analysis in French",
+    "status": "completed",
+    "priority": "high",
+    "id": "matic-analysis"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "content": "Analyser et optimiser la demande utilisateur avec le prompt-optimizer",
+    "status": "completed",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Examiner les prompts d'agents existants pour s'en inspirer",
+    "status": "completed",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Concevoir l'architecture de la slash command de création de projet",
+    "status": "completed",
+    "priority": "high",
+    "id": "3"
+  },
+  {
+    "content": "Créer le prompt principal de la slash command",
+    "status": "completed",
+    "priority": "high",
+    "id": "4"
+  },
+  {
+    "content": "Définir la structure de rangement et d'organisation des projets",
+    "status": "completed",
+    "priority": "medium",
+    "id": "5"
+  },
+  {
+    "content": "Intégrer les agents appropriés dans le workflow",
+    "status": "completed",
+    "priority": "medium",
+    "id": "6"
+  },
+  {
+    "content": "Valider la solution complète avec le task-completion-validator",
+    "status": "completed",
+    "priority": "high",
+    "id": "7"
+  }
+]

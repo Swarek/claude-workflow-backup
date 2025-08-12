@@ -1,0 +1,32 @@
+[
+  {
+    "content": "Créer CLAUDE.md principal - Centre de Commandement Business",
+    "status": "completed",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Créer docs/BUSINESS_CONTEXT.md avec contexte entreprise",
+    "status": "completed",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Créer docs/PROJECT_REGISTRY.md - catalogue des outils",
+    "status": "completed",
+    "priority": "medium",
+    "id": "3"
+  },
+  {
+    "content": "Créer docs/WORKFLOW_PATTERNS.md - workflows business",
+    "status": "completed",
+    "priority": "medium",
+    "id": "4"
+  },
+  {
+    "content": "Créer structure dossiers prompts/, templates/, content/",
+    "status": "completed",
+    "priority": "medium",
+    "id": "5"
+  }
+]

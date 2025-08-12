@@ -1,0 +1,32 @@
+[
+  {
+    "content": "Analyser pourquoi Emma perd le contexte linguistique initial",
+    "status": "completed",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Corriger la gestion du contexte multilingue dans Emma",
+    "status": "completed",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Ajouter règles claires pour switch linguistique mid-conversation",
+    "status": "completed",
+    "priority": "high",
+    "id": "3"
+  },
+  {
+    "content": "Créer Emma v27 avec meilleure gestion contexte linguistique",
+    "status": "completed",
+    "priority": "high",
+    "id": "4"
+  },
+  {
+    "content": "Mettre à jour ELEVENLABS_MASTER_OBLIGATIONS.md avec problème switch langue",
+    "status": "pending",
+    "priority": "medium",
+    "id": "5"
+  }
+]

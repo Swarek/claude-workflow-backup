@@ -1,0 +1,14 @@
+[
+  {
+    "content": "Lancer un orchestrateur pour enrichir les 11 leads de input_companies.csv",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Vérifier que le CSV final contient bien les 11 entreprises enrichies",
+    "status": "pending",
+    "priority": "medium",
+    "id": "2"
+  }
+]

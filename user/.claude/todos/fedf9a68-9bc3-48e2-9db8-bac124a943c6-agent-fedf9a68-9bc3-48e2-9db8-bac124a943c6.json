@@ -1,0 +1,38 @@
+[
+  {
+    "content": "Analyser l'architecture complète du projet general_space",
+    "status": "completed",
+    "priority": "high",
+    "id": "analyze-complete-1"
+  },
+  {
+    "content": "Comprendre le contexte business de Peerlab (agents IA vocaux)",
+    "status": "completed",
+    "priority": "high",
+    "id": "understand-business-1"
+  },
+  {
+    "content": "Explorer le système CRM claude_instantly avec Graphiti/Neo4j",
+    "status": "completed",
+    "priority": "high",
+    "id": "explore-crm-1"
+  },
+  {
+    "content": "Examiner le système de mémoire Zep pour contexte persistant",
+    "status": "completed",
+    "priority": "medium",
+    "id": "review-memory-1"
+  },
+  {
+    "content": "Vérifier les tâches en cours et leads urgents à traiter",
+    "status": "completed",
+    "priority": "high",
+    "id": "check-todos-1"
+  },
+  {
+    "content": "Comprendre le système d'automatisation de productivité",
+    "status": "completed",
+    "priority": "medium",
+    "id": "understand-automation-1"
+  }
+]

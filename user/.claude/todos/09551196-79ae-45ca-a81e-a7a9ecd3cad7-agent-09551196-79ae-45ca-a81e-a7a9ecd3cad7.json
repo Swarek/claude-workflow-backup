@@ -1,0 +1,26 @@
+[
+  {
+    "content": "Créer l'agent ElevenLabs 'Project Status Assistant' avec prompt optimisé",
+    "status": "completed",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Définir le workflow d'ajout/suppression de knowledge base",
+    "status": "completed",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Tester l'agent avec un appel réel",
+    "status": "completed",
+    "priority": "medium",
+    "id": "3"
+  },
+  {
+    "content": "Créer une fonction réutilisable pour les appels de fin de projet",
+    "status": "completed",
+    "priority": "medium",
+    "id": "4"
+  }
+]

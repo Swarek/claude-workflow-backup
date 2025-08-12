@@ -1,0 +1,50 @@
+[
+  {
+    "content": "Créer la structure de dossiers dans ../veo3-prompt-system/",
+    "status": "completed",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Créer README.md avec vue d'ensemble du système",
+    "status": "completed",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Créer BEST_PRACTICES.md avec guide détaillé",
+    "status": "completed",
+    "priority": "high",
+    "id": "3"
+  },
+  {
+    "content": "Créer les 6 agents spécialisés dans agents/",
+    "status": "completed",
+    "priority": "high",
+    "id": "4"
+  },
+  {
+    "content": "Créer les 5 templates JSON dans templates/",
+    "status": "completed",
+    "priority": "medium",
+    "id": "5"
+  },
+  {
+    "content": "Documenter les workflows dans workflows/",
+    "status": "completed",
+    "priority": "medium",
+    "id": "6"
+  },
+  {
+    "content": "Ajouter des exemples pratiques dans examples/",
+    "status": "pending",
+    "priority": "low",
+    "id": "7"
+  },
+  {
+    "content": "Créer les outils utilitaires dans tools/",
+    "status": "pending",
+    "priority": "low",
+    "id": "8"
+  }
+]

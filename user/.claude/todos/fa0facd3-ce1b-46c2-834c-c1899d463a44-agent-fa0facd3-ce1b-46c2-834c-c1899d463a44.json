@@ -1,0 +1,17 @@
+[
+  {
+    "content": "Créer l'agent closer avec prompt et knowledge base",
+    "status": "completed",
+    "id": "1"
+  },
+  {
+    "content": "Modifier Sophie - remplacer end_call par transfer_to_agent",
+    "status": "completed",
+    "id": "2"
+  },
+  {
+    "content": "Modifier Pierre - remplacer end_call par transfer_to_agent",
+    "status": "completed",
+    "id": "3"
+  }
+]

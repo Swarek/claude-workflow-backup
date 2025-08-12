@@ -1,0 +1,92 @@
+[
+  {
+    "content": "Configurer le système de suivi pour l'enrichissement parallèle du Groupe Gamma (10 entreprises)",
+    "status": "completed",
+    "priority": "high",
+    "id": "todo-1"
+  },
+  {
+    "content": "Recherche contexte marché restauration France 2025",
+    "status": "completed",
+    "priority": "high",
+    "id": "todo-2"
+  },
+  {
+    "content": "Lancer 10 agents company-enrichment-expert en parallèle",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "todo-3"
+  },
+  {
+    "content": "Suivi enrichissement - Pepperico",
+    "status": "pending",
+    "priority": "medium",
+    "id": "todo-4"
+  },
+  {
+    "content": "Suivi enrichissement - Camus Camus",
+    "status": "pending",
+    "priority": "medium",
+    "id": "todo-5"
+  },
+  {
+    "content": "Suivi enrichissement - Les Assembleurs Garibaldi",
+    "status": "pending",
+    "priority": "medium",
+    "id": "todo-6"
+  },
+  {
+    "content": "Suivi enrichissement - Le Scone Café",
+    "status": "pending",
+    "priority": "medium",
+    "id": "todo-7"
+  },
+  {
+    "content": "Suivi enrichissement - DNA PARADIS GROUP",
+    "status": "pending",
+    "priority": "medium",
+    "id": "todo-8"
+  },
+  {
+    "content": "Suivi enrichissement - L'assiette des Chefs",
+    "status": "pending",
+    "priority": "medium",
+    "id": "todo-9"
+  },
+  {
+    "content": "Suivi enrichissement - ProNoïa",
+    "status": "pending",
+    "priority": "medium",
+    "id": "todo-10"
+  },
+  {
+    "content": "Suivi enrichissement - Quick",
+    "status": "pending",
+    "priority": "medium",
+    "id": "todo-11"
+  },
+  {
+    "content": "Suivi enrichissement - FITZ GROUP",
+    "status": "pending",
+    "priority": "medium",
+    "id": "todo-12"
+  },
+  {
+    "content": "Suivi enrichissement - GROUPE CRESCENDO RESTAURATION",
+    "status": "pending",
+    "priority": "medium",
+    "id": "todo-13"
+  },
+  {
+    "content": "Consolider les données dans enrichissement_groupe_gamma.csv",
+    "status": "pending",
+    "priority": "high",
+    "id": "todo-14"
+  },
+  {
+    "content": "Générer rapport d'analyse cross-entreprises",
+    "status": "pending",
+    "priority": "high",
+    "id": "todo-15"
+  }
+]

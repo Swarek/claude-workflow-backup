@@ -1,0 +1,26 @@
+[
+  {
+    "content": "Créer workflow-orchestrator avec meta-agent",
+    "status": "completed",
+    "priority": "high",
+    "id": "10"
+  },
+  {
+    "content": "Mettre à jour ~/.claude/CLAUDE.md avec reminders pour orchestrateur",
+    "status": "completed",
+    "priority": "high",
+    "id": "11"
+  },
+  {
+    "content": "Tester l'orchestrateur avec exemples de délégation",
+    "status": "in_progress",
+    "priority": "medium",
+    "id": "12"
+  },
+  {
+    "content": "Documenter les patterns d'utilisation",
+    "status": "pending",
+    "priority": "low",
+    "id": "13"
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "content": "Gather current hospitality and food service industry trends and market context",
+    "status": "completed",
+    "priority": "high",
+    "id": "market_context"
+  },
+  {
+    "content": "Research IMPACT RESTAURATION - French restaurant consulting company",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "impact_restauration"
+  },
+  {
+    "content": "Research For True Foodies Only Inc. - Food & beverage lifestyle company",
+    "status": "pending",
+    "priority": "high",
+    "id": "for_true_foodies"
+  },
+  {
+    "content": "Research Barrière - Luxury hospitality group (3200 employees)",
+    "status": "pending",
+    "priority": "high",
+    "id": "barriere"
+  },
+  {
+    "content": "Research DAROCO GROUP - Italian restaurant and cocktail bar group (42 employees)",
+    "status": "pending",
+    "priority": "high",
+    "id": "daroco_group"
+  },
+  {
+    "content": "Research BAGELSTEIN - Bagel restaurant chain (200 employees)",
+    "status": "pending",
+    "priority": "high",
+    "id": "bagelstein"
+  },
+  {
+    "content": "Research McDonald's - Global fast food chain (150,000 employees)",
+    "status": "pending",
+    "priority": "high",
+    "id": "mcdonalds"
+  },
+  {
+    "content": "Research Chai Vincent - Small restaurant business (7 employees)",
+    "status": "pending",
+    "priority": "high",
+    "id": "chai_vincent"
+  },
+  {
+    "content": "Research Groupe Delineo - Restaurant franchise group (620 employees)",
+    "status": "pending",
+    "priority": "high",
+    "id": "groupe_delineo"
+  },
+  {
+    "content": "Research Four Seasons Hotels and Resorts - Luxury hotel operator (50,000 employees)",
+    "status": "pending",
+    "priority": "high",
+    "id": "four_seasons"
+  },
+  {
+    "content": "Research Manitas - Café céramique - Coffee shop with ceramic painting (3 employees)",
+    "status": "pending",
+    "priority": "high",
+    "id": "manitas_cafe"
+  },
+  {
+    "content": "Consolidate all research findings and perform cross-company analysis",
+    "status": "pending",
+    "priority": "medium",
+    "id": "consolidate_analysis"
+  },
+  {
+    "content": "Generate strategic insights and prioritization framework",
+    "status": "pending",
+    "priority": "medium",
+    "id": "strategic_insights"
+  },
+  {
+    "content": "Compile comprehensive consolidated intelligence report",
+    "status": "pending",
+    "priority": "medium",
+    "id": "final_report"
+  }
+]

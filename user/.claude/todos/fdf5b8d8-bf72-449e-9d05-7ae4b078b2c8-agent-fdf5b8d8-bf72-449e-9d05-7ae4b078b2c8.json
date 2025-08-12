@@ -1,0 +1,27 @@
+[
+  {
+    "content": "Vérifier la connexion à Supabase",
+    "status": "in_progress",
+    "id": "1"
+  },
+  {
+    "content": "Tester le webhook ElevenLabs",
+    "status": "pending",
+    "id": "2"
+  },
+  {
+    "content": "Vérifier les tables et données dans la base",
+    "status": "pending",
+    "id": "3"
+  },
+  {
+    "content": "Analyser les logs récents",
+    "status": "pending",
+    "id": "4"
+  },
+  {
+    "content": "Vérifier les variables d'environnement",
+    "status": "pending",
+    "id": "5"
+  }
+]

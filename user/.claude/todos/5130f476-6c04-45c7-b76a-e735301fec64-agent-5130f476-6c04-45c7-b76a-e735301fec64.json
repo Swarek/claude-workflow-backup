@@ -1,0 +1,22 @@
+[
+  {
+    "content": "Supprimer infos_project.md (obsolète)",
+    "status": "completed",
+    "id": "1"
+  },
+  {
+    "content": "Corriger le formatage dans CLAUDE.md",
+    "status": "completed",
+    "id": "2"
+  },
+  {
+    "content": "Corriger le formatage dans implementation_complete.md",
+    "status": "completed",
+    "id": "3"
+  },
+  {
+    "content": "Nettoyer les duplications",
+    "status": "completed",
+    "id": "4"
+  }
+]

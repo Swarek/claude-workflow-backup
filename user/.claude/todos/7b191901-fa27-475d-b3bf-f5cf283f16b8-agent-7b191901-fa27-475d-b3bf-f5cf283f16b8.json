@@ -1,0 +1,80 @@
+[
+  {
+    "content": "Créer la nouvelle structure de dossiers pour claude_instantly",
+    "status": "completed",
+    "priority": "high",
+    "id": "reorg-1"
+  },
+  {
+    "content": "Déplacer les fichiers Python graphiti-*.py vers scripts/python/graphiti/",
+    "status": "completed",
+    "priority": "high",
+    "id": "reorg-2"
+  },
+  {
+    "content": "Déplacer les fichiers Python analyze-*.py vers scripts/python/analysis/",
+    "status": "completed",
+    "priority": "high",
+    "id": "reorg-3"
+  },
+  {
+    "content": "Déplacer les fichiers Python sync-*.py vers scripts/python/sync/",
+    "status": "completed",
+    "priority": "high",
+    "id": "reorg-4"
+  },
+  {
+    "content": "Déplacer les fichiers Python test-*.py vers scripts/python/test/",
+    "status": "completed",
+    "priority": "high",
+    "id": "reorg-5"
+  },
+  {
+    "content": "Déplacer tous les fichiers *.html vers web/visualizations/",
+    "status": "completed",
+    "priority": "medium",
+    "id": "reorg-6"
+  },
+  {
+    "content": "Déplacer tous les fichiers JSON d'analyse datés vers data/analysis/",
+    "status": "completed",
+    "priority": "medium",
+    "id": "reorg-7"
+  },
+  {
+    "content": "Déplacer toute la documentation GRAPHITI-*.md vers docs/graphiti/",
+    "status": "completed",
+    "priority": "medium",
+    "id": "reorg-8"
+  },
+  {
+    "content": "Mettre à jour toutes les références dans les fichiers",
+    "status": "completed",
+    "priority": "high",
+    "id": "reorg-9"
+  },
+  {
+    "content": "Créer MIGRATION_NOTES.md documentant tous les changements",
+    "status": "completed",
+    "priority": "high",
+    "id": "reorg-10"
+  },
+  {
+    "content": "Mettre à jour le README.md avec la nouvelle structure",
+    "status": "completed",
+    "priority": "high",
+    "id": "reorg-11"
+  },
+  {
+    "content": "Tester que tout fonctionne encore correctement",
+    "status": "completed",
+    "priority": "high",
+    "id": "reorg-12"
+  },
+  {
+    "content": "Faire un commit Git avec tous les changements",
+    "status": "completed",
+    "priority": "medium",
+    "id": "reorg-13"
+  }
+]

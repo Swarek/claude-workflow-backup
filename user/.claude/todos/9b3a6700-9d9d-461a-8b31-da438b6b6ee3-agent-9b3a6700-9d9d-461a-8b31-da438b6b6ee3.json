@@ -1,0 +1,26 @@
+[
+  {
+    "content": "Créer l'agent company-enrichment-expert via meta-agent",
+    "status": "completed",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Créer l'agent company-enrichment-parallel-orchestrator via meta-agent",
+    "status": "completed",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Tester l'architecture parallèle avec quelques entreprises test",
+    "status": "in_progress",
+    "priority": "medium",
+    "id": "3"
+  },
+  {
+    "content": "Préparer l'interface pour traitement du CSV",
+    "status": "pending",
+    "priority": "medium",
+    "id": "4"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "content": "Compiler et synthétiser les 20 recherches sur les Knowledge Bases ElevenLabs",
+    "status": "completed",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Créer la structure du guide ELEVENLABS_KB_BEST_PRACTICES.md",
+    "status": "completed",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Rédiger les sections principales du guide basées sur les recherches",
+    "status": "completed",
+    "priority": "high",
+    "id": "3"
+  },
+  {
+    "content": "Ajouter des exemples concrets et templates pratiques",
+    "status": "completed",
+    "priority": "medium",
+    "id": "4"
+  },
+  {
+    "content": "Créer des tableaux comparatifs et métriques de performance",
+    "status": "completed",
+    "priority": "medium",
+    "id": "5"
+  },
+  {
+    "content": "Finaliser avec checklist et recommandations prioritaires",
+    "status": "completed",
+    "priority": "medium",
+    "id": "6"
+  }
+]

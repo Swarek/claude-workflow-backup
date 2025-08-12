@@ -1,0 +1,20 @@
+[
+  {
+    "content": "Enrichir patterns_observes.md avec insights des 11 leads",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "enrich-patterns"
+  },
+  {
+    "content": "Mettre à jour email_templates.md avec hooks qui marchent",
+    "status": "pending",
+    "priority": "high",
+    "id": "update-templates"
+  },
+  {
+    "content": "Compléter value_props.md avec objections réelles",
+    "status": "pending",
+    "priority": "medium",
+    "id": "complete-value-props"
+  }
+]

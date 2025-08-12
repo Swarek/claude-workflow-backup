@@ -1,0 +1,50 @@
+[
+  {
+    "content": "Gather current ETH price data, market cap, trading volume, and 24h performance",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Collect DeFi metrics including TVL, DEX volumes, lending protocols data",
+    "status": "pending",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Research Ethereum staking data - staked ETH, validators, rewards, withdrawals",
+    "status": "pending",
+    "priority": "high",
+    "id": "3"
+  },
+  {
+    "content": "Perform technical analysis - chart patterns, indicators, support/resistance levels",
+    "status": "pending",
+    "priority": "medium",
+    "id": "4"
+  },
+  {
+    "content": "Analyze recent news and developments affecting Ethereum",
+    "status": "pending",
+    "priority": "medium",
+    "id": "5"
+  },
+  {
+    "content": "Assess market sentiment and institutional activity",
+    "status": "pending",
+    "priority": "medium",
+    "id": "6"
+  },
+  {
+    "content": "Evaluate risks and competitive landscape",
+    "status": "pending",
+    "priority": "low",
+    "id": "7"
+  },
+  {
+    "content": "Compile comprehensive analysis report",
+    "status": "pending",
+    "priority": "high",
+    "id": "8"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "content": "Analyser le problème de répétition excessive de 'Pardon ?'",
+    "status": "completed",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Créer Emma v20.10 avec variations naturelles",
+    "status": "completed",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Ajouter système de rotation pour demandes de répétition",
+    "status": "completed",
+    "priority": "high",
+    "id": "3"
+  },
+  {
+    "content": "Créer templates contextuels de variations",
+    "status": "completed",
+    "priority": "high",
+    "id": "4"
+  },
+  {
+    "content": "Mettre à jour la documentation (PROJETS_ACTIFS, ERREURS_CRITIQUES)",
+    "status": "completed",
+    "priority": "high",
+    "id": "5"
+  },
+  {
+    "content": "Créer rapport EMMA_V20_10_UPDATE_REPORT.md",
+    "status": "completed",
+    "priority": "medium",
+    "id": "6"
+  }
+]

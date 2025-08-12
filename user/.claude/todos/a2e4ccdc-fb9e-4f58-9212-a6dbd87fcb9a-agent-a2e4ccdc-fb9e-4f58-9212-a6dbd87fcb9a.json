@@ -1,0 +1,62 @@
+[
+  {
+    "content": "Améliorer CLAUDE.md avec Pattern Recognition et Agent Coordination",
+    "status": "completed",
+    "priority": "high",
+    "id": "enhance-claude-md"
+  },
+  {
+    "content": "Mettre à jour productivity-assistant avec ton chaleureux et tools",
+    "status": "completed",
+    "priority": "high",
+    "id": "update-productivity-assistant"
+  },
+  {
+    "content": "Créer email-writer agent pour emails haute conversion",
+    "status": "completed",
+    "priority": "high",
+    "id": "create-email-writer"
+  },
+  {
+    "content": "Créer calendar-manager agent pour scheduling intelligent",
+    "status": "completed",
+    "priority": "high",
+    "id": "create-calendar-manager"
+  },
+  {
+    "content": "Créer lead-analyzer agent pour scoring automatique",
+    "status": "completed",
+    "priority": "high",
+    "id": "create-lead-analyzer"
+  },
+  {
+    "content": "Créer commande /morning-briefing pour routine matinale",
+    "status": "completed",
+    "priority": "medium",
+    "id": "create-morning-briefing"
+  },
+  {
+    "content": "Créer commande /lead-campaign pour campagnes automatisées",
+    "status": "completed",
+    "priority": "medium",
+    "id": "create-lead-campaign"
+  },
+  {
+    "content": "Créer commande /week-optimizer pour planning hebdomadaire",
+    "status": "completed",
+    "priority": "medium",
+    "id": "create-week-optimizer"
+  },
+  {
+    "content": "Créer commande /meeting-flow pour orchestration meetings",
+    "status": "completed",
+    "priority": "medium",
+    "id": "create-meeting-flow"
+  },
+  {
+    "content": "Créer commande /business-metrics pour analyse ROI",
+    "status": "completed",
+    "priority": "medium",
+    "id": "create-business-metrics"
+  }
+]

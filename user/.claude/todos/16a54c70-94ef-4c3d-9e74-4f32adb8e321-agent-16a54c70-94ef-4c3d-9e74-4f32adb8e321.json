@@ -1,0 +1,38 @@
+[
+  {
+    "content": "Supprimer elevenlabs-prompt-assembler.md",
+    "status": "completed",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Supprimer prompt-info-parser.md",
+    "status": "completed",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Supprimer response-format-optimizer.md",
+    "status": "completed",
+    "priority": "high",
+    "id": "3"
+  },
+  {
+    "content": "Supprimer conversation-flow-architect.md",
+    "status": "completed",
+    "priority": "high",
+    "id": "4"
+  },
+  {
+    "content": "Supprimer voice-personality-designer.md",
+    "status": "completed",
+    "priority": "high",
+    "id": "5"
+  },
+  {
+    "content": "Vérifier que les 4 agents restants sont cohérents",
+    "status": "completed",
+    "priority": "medium",
+    "id": "6"
+  }
+]

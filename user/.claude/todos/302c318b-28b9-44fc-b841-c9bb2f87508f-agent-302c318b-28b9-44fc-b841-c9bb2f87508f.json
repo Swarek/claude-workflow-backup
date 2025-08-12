@@ -1,0 +1,38 @@
+[
+  {
+    "content": "Create a script to launch multiple crypto agents in parallel",
+    "status": "completed",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Implement parallel execution logic for crypto agents",
+    "status": "completed",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Test parallel crypto agent execution",
+    "status": "completed",
+    "priority": "medium",
+    "id": "3"
+  },
+  {
+    "content": "Launch 20 crypto agents simultaneously",
+    "status": "completed",
+    "priority": "high",
+    "id": "4"
+  },
+  {
+    "content": "Create crypto orchestrator agent using meta-agent",
+    "status": "completed",
+    "priority": "high",
+    "id": "5"
+  },
+  {
+    "content": "Test the new crypto-parallel-orchestrator agent",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "6"
+  }
+]

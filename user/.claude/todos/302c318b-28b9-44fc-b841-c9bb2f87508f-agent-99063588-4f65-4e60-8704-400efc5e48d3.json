@@ -1,0 +1,50 @@
+[
+  {
+    "content": "Gather current SOL price data, market cap, and trading volume from multiple sources",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "sol_analysis_1"
+  },
+  {
+    "content": "Research Solana network performance metrics - TPS, block times, downtime incidents",
+    "status": "pending",
+    "priority": "high",
+    "id": "sol_analysis_2"
+  },
+  {
+    "content": "Analyze Solana DeFi ecosystem - Total Value Locked (TVL) trends and major protocols",
+    "status": "pending",
+    "priority": "high",
+    "id": "sol_analysis_3"
+  },
+  {
+    "content": "Examine Solana NFT market volume, trends, and major collections",
+    "status": "pending",
+    "priority": "medium",
+    "id": "sol_analysis_4"
+  },
+  {
+    "content": "Research validator metrics - count, stake distribution, rewards",
+    "status": "pending",
+    "priority": "medium",
+    "id": "sol_analysis_5"
+  },
+  {
+    "content": "Perform technical analysis - price charts, indicators, support/resistance levels",
+    "status": "pending",
+    "priority": "high",
+    "id": "sol_analysis_6"
+  },
+  {
+    "content": "Gather recent news and developments affecting Solana ecosystem",
+    "status": "pending",
+    "priority": "medium",
+    "id": "sol_analysis_7"
+  },
+  {
+    "content": "Compile comprehensive analysis report with all findings",
+    "status": "pending",
+    "priority": "high",
+    "id": "sol_analysis_8"
+  }
+]

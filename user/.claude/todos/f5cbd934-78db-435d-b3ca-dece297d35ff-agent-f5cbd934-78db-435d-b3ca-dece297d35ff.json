@@ -1,0 +1,26 @@
+[
+  {
+    "content": "Lire la commande actuelle doc-collaborate.md",
+    "status": "completed",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Modifier pour supprimer --type et --depth",
+    "status": "completed",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Ajouter logique de détection automatique du type de document",
+    "status": "completed",
+    "priority": "high",
+    "id": "3"
+  },
+  {
+    "content": "Simplifier argument-hint pour avoir juste <user-request>",
+    "status": "completed",
+    "priority": "medium",
+    "id": "4"
+  }
+]

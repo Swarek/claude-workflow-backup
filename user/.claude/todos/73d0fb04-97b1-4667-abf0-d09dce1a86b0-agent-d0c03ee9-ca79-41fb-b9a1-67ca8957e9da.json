@@ -1,0 +1,44 @@
+[
+  {
+    "content": "Configurer le système de suivi pour 10 agents parallèles",
+    "status": "completed",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Rechercher le contexte marché de la restauration en France",
+    "status": "completed",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Lancer 10 agents company-enrichment-expert en parallèle",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "3"
+  },
+  {
+    "content": "Collecter et consolider les résultats des 10 agents",
+    "status": "pending",
+    "priority": "high",
+    "id": "4"
+  },
+  {
+    "content": "Analyser les tendances cross-entreprises",
+    "status": "pending",
+    "priority": "medium",
+    "id": "5"
+  },
+  {
+    "content": "Créer le fichier CSV enrichissement_groupe_3.csv",
+    "status": "pending",
+    "priority": "high",
+    "id": "6"
+  },
+  {
+    "content": "Générer le rapport consolidé final",
+    "status": "pending",
+    "priority": "high",
+    "id": "7"
+  }
+]

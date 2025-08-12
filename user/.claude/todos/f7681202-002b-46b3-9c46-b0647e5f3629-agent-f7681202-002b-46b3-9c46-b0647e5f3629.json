@@ -1,0 +1,20 @@
+[
+  {
+    "content": "Créer l'agent voice-speaker avec le meta-agent",
+    "status": "completed",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Tester l'agent avec un texte simple",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Vérifier la suppression automatique des fichiers",
+    "status": "pending",
+    "priority": "medium",
+    "id": "3"
+  }
+]

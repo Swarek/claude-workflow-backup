@@ -1,0 +1,56 @@
+[
+  {
+    "content": "Créer workspace Slack pour suivi associés - channels: #objectifs-weekly #wins #blockers #decisions",
+    "status": "pending",
+    "priority": "high",
+    "id": "slack-setup-001"
+  },
+  {
+    "content": "[URGENT] Finaliser documentation commerciale Peerlab pour Stéphane Reumont (Hôtel Suisse) - enrichir avec offre détaillée hôtellerie",
+    "status": "pending",
+    "priority": "high",
+    "id": "doc-commercial-001"
+  },
+  {
+    "content": "Agent démo Alexandre Sapranoff (Brendy's cafe) - Lead HOT 🔥 - 3 réponses, call 33min - personnaliser pour concept café",
+    "status": "pending",
+    "priority": "high",
+    "id": "agent-demo-001"
+  },
+  {
+    "content": "Agent démo Fabrice Fruoco (Basilic & Co) - Lead WARM 🟡 - 1 réponse, call 31min - adapter pour restaurant italien",
+    "status": "pending",
+    "priority": "high",
+    "id": "agent-demo-002"
+  },
+  {
+    "content": "Agent démo Stéphane Reumont (Hôtel Suisse @brp.ch) - Meeting IA vocale, call 46min - focus hôtellerie premium",
+    "status": "pending",
+    "priority": "high",
+    "id": "agent-demo-003"
+  },
+  {
+    "content": "Agent démo Aurore Charbonnel (PANORAMA Hospitality) - Lead HOT 🔥 - 3 réponses - groupe hôtelier 79 employés",
+    "status": "pending",
+    "priority": "high",
+    "id": "agent-demo-004"
+  },
+  {
+    "content": "Agent démo Guillaume Aroule (Gimmy) - 1 réponse - Note: bug API Instantly pour récupérer ses emails",
+    "status": "pending",
+    "priority": "medium",
+    "id": "agent-demo-005"
+  },
+  {
+    "content": "Agent démo Henri Marveaux (Quick) - 1 réponse, 2 calls 10min - adapter pour fast food grande chaîne",
+    "status": "pending",
+    "priority": "medium",
+    "id": "agent-demo-006"
+  },
+  {
+    "content": "NOTE IMPORTANTE: La sécurisation de la mémoire des agents prend du temps car priorité maximale sur la sécurité des données. Agent sans mémoire disponible en attendant pour démos rapides.",
+    "status": "pending",
+    "priority": "low",
+    "id": "memory-security-note"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "content": "Rédiger email de suivi pour Nicolas (Mohom)",
+    "status": "completed",
+    "id": "1"
+  },
+  {
+    "content": "Inclure les points clés de l'appel d'hier",
+    "status": "completed",
+    "id": "2"
+  },
+  {
+    "content": "Mentionner les améliorations de l'agent IA",
+    "status": "completed",
+    "id": "3"
+  },
+  {
+    "content": "Ajouter note sur latences GPT",
+    "status": "completed",
+    "id": "4"
+  },
+  {
+    "content": "Finaliser avec CTA et prochaines étapes",
+    "status": "completed",
+    "id": "5"
+  },
+  {
+    "content": "Créer fichier avec email final",
+    "status": "completed",
+    "id": "6"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "content": "Configuration initiale et préparation du processus d'enrichissement",
+    "status": "completed",
+    "priority": "high",
+    "id": "todo-001"
+  },
+  {
+    "content": "Collecte du contexte marché global (restauration, hôtellerie, food & beverage)",
+    "status": "completed",
+    "priority": "high",
+    "id": "todo-002"
+  },
+  {
+    "content": "Enrichissement parallèle - IMPACT RESTAURATION",
+    "status": "completed",
+    "priority": "medium",
+    "id": "todo-003"
+  },
+  {
+    "content": "Enrichissement parallèle - For True Foodies Only Inc.",
+    "status": "completed",
+    "priority": "medium",
+    "id": "todo-004"
+  },
+  {
+    "content": "Enrichissement parallèle - Barrière",
+    "status": "completed",
+    "priority": "medium",
+    "id": "todo-005"
+  },
+  {
+    "content": "Enrichissement parallèle - DAROCO GROUP",
+    "status": "completed",
+    "priority": "medium",
+    "id": "todo-006"
+  },
+  {
+    "content": "Enrichissement parallèle - BAGELSTEIN",
+    "status": "completed",
+    "priority": "medium",
+    "id": "todo-007"
+  },
+  {
+    "content": "Enrichissement parallèle - McDonald's",
+    "status": "completed",
+    "priority": "medium",
+    "id": "todo-008"
+  },
+  {
+    "content": "Enrichissement parallèle - Chai Vincent",
+    "status": "completed",
+    "priority": "medium",
+    "id": "todo-009"
+  },
+  {
+    "content": "Enrichissement parallèle - Groupe Delineo",
+    "status": "completed",
+    "priority": "medium",
+    "id": "todo-010"
+  },
+  {
+    "content": "Enrichissement parallèle - Four Seasons Hotels and Resorts",
+    "status": "completed",
+    "priority": "medium",
+    "id": "todo-011"
+  },
+  {
+    "content": "Enrichissement parallèle - Manitas",
+    "status": "completed",
+    "priority": "medium",
+    "id": "todo-012"
+  },
+  {
+    "content": "Consolidation des résultats et analyse croisée",
+    "status": "completed",
+    "priority": "high",
+    "id": "todo-013"
+  },
+  {
+    "content": "Génération du fichier CSV avec tous les enrichissements",
+    "status": "completed",
+    "priority": "high",
+    "id": "todo-014"
+  },
+  {
+    "content": "Rapport final avec recommandations stratégiques",
+    "status": "completed",
+    "priority": "high",
+    "id": "todo-015"
+  }
+]

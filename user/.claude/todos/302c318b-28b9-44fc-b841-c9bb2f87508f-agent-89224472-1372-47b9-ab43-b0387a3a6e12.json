@@ -1,0 +1,38 @@
+[
+  {
+    "content": "Gather current DOGE price data, market cap, and trading volume from multiple sources",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Research recent social sentiment data and community activity around Dogecoin",
+    "status": "pending",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Analyze whale movement data and large transaction patterns",
+    "status": "pending",
+    "priority": "high",
+    "id": "3"
+  },
+  {
+    "content": "Research recent Elon Musk tweets and correlations with DOGE price movements",
+    "status": "pending",
+    "priority": "high",
+    "id": "4"
+  },
+  {
+    "content": "Gather technical analysis data including chart patterns and indicators",
+    "status": "pending",
+    "priority": "medium",
+    "id": "5"
+  },
+  {
+    "content": "Compile comprehensive analysis report with all findings",
+    "status": "pending",
+    "priority": "medium",
+    "id": "6"
+  }
+]

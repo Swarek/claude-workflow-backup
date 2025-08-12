@@ -1,0 +1,27 @@
+[
+  {
+    "content": "Modifier la fonction pour utiliser agent_id au lieu de phone_number",
+    "status": "completed",
+    "id": "1"
+  },
+  {
+    "content": "Extraire la durée depuis time_in_call_secs du transcript",
+    "status": "completed",
+    "id": "2"
+  },
+  {
+    "content": "Rechercher l'agent par elevenlabs_agent_id dans configuration",
+    "status": "completed",
+    "id": "3"
+  },
+  {
+    "content": "Redéployer la fonction",
+    "status": "completed",
+    "id": "4"
+  },
+  {
+    "content": "Tester avec le format réel d'ElevenLabs",
+    "status": "completed",
+    "id": "5"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "content": "Générer rapport audio du statut projet avec voice-speaker",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "report-audio-1"
+  },
+  {
+    "content": "Créer dashboard visuel des métriques clés",
+    "status": "pending",
+    "priority": "medium",
+    "id": "dashboard-visual-2"
+  },
+  {
+    "content": "Préparer email de synthèse structuré pour Mathis",
+    "status": "pending",
+    "priority": "medium",
+    "id": "email-synthese-3"
+  },
+  {
+    "content": "Mettre à jour TODOS.md avec nouvelles priorités",
+    "status": "pending",
+    "priority": "low",
+    "id": "update-todos-4"
+  },
+  {
+    "content": "Documenter les décisions dans CLAUDE.md",
+    "status": "pending",
+    "priority": "low",
+    "id": "doc-decisions-5"
+  }
+]

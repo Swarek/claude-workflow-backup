@@ -1,0 +1,26 @@
+[
+  {
+    "content": "Désinstaller Claude Code actuel",
+    "status": "completed",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Nettoyer les fichiers de configuration",
+    "status": "completed",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Réinstaller Claude Code proprement",
+    "status": "completed",
+    "priority": "high",
+    "id": "3"
+  },
+  {
+    "content": "Vérifier que l'installation fonctionne",
+    "status": "completed",
+    "priority": "medium",
+    "id": "4"
+  }
+]

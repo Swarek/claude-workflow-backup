@@ -1,0 +1,26 @@
+[
+  {
+    "content": "Lancer Orchestrateur Alpha avec 10 entreprises (Groupe 1: IMPACT RESTAURATION → Manitas)",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "orchestrator-alpha"
+  },
+  {
+    "content": "Lancer Orchestrateur Beta avec 10 entreprises (Groupe 2: Rosaparks → La Robe & la Mousse)",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "orchestrator-beta"
+  },
+  {
+    "content": "Lancer Orchestrateur Gamma avec 10 entreprises (Groupe 3: Pepperico → CRESCENDO RESTAURATION)",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "orchestrator-gamma"
+  },
+  {
+    "content": "Consolider les 3 fichiers CSV en un rapport master final",
+    "status": "pending",
+    "priority": "medium",
+    "id": "consolidation"
+  }
+]

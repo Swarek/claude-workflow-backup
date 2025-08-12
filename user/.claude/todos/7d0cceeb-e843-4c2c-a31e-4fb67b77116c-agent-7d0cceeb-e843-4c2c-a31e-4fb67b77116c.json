@@ -1,0 +1,56 @@
+[
+  {
+    "content": "Mettre à jour le brief créatif avec le nouveau concept",
+    "status": "completed",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Réviser le storyboard pour les 4 nouvelles scènes",
+    "status": "completed",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Mettre à jour le guide de style visuel",
+    "status": "completed",
+    "priority": "medium",
+    "id": "3"
+  },
+  {
+    "content": "Réviser le guide de continuité pour le nouveau concept",
+    "status": "completed",
+    "priority": "medium",
+    "id": "4"
+  },
+  {
+    "content": "Créer les prompts Veo3 optimisés en JSON",
+    "status": "completed",
+    "priority": "high",
+    "id": "5"
+  },
+  {
+    "content": "Reconceptualiser la vidéo en version positive uniquement",
+    "status": "completed",
+    "priority": "high",
+    "id": "6"
+  },
+  {
+    "content": "Ajouter référence Peerlab dans le prompt optimisé",
+    "status": "completed",
+    "priority": "high",
+    "id": "7"
+  },
+  {
+    "content": "Re-lire BEST_PRACTICES pour créer prompt optimal site web",
+    "status": "completed",
+    "priority": "high",
+    "id": "8"
+  },
+  {
+    "content": "Créer prompt final avec structure 8 composants",
+    "status": "completed",
+    "priority": "high",
+    "id": "9"
+  }
+]

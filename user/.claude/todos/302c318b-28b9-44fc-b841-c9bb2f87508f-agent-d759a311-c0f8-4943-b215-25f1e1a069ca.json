@@ -1,0 +1,50 @@
+[
+  {
+    "content": "Gather current ADA price data, market cap, and trading metrics",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Research Cardano development activity and GitHub metrics",
+    "status": "pending",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Analyze DeFi ecosystem growth on Cardano",
+    "status": "pending",
+    "priority": "high",
+    "id": "3"
+  },
+  {
+    "content": "Research Hydra scaling solution progress and implementation",
+    "status": "pending",
+    "priority": "medium",
+    "id": "4"
+  },
+  {
+    "content": "Collect staking metrics and pool data",
+    "status": "pending",
+    "priority": "high",
+    "id": "5"
+  },
+  {
+    "content": "Perform technical analysis and price trend evaluation",
+    "status": "pending",
+    "priority": "medium",
+    "id": "6"
+  },
+  {
+    "content": "Assess market sentiment and recent news developments",
+    "status": "pending",
+    "priority": "medium",
+    "id": "7"
+  },
+  {
+    "content": "Compile comprehensive analysis report",
+    "status": "pending",
+    "priority": "low",
+    "id": "8"
+  }
+]

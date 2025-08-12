@@ -1,0 +1,26 @@
+[
+  {
+    "content": "Examine repository structure and requirements",
+    "status": "completed",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Install dependencies and set up the project",
+    "status": "completed",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Configure the usage monitor",
+    "status": "completed",
+    "priority": "medium",
+    "id": "3"
+  },
+  {
+    "content": "Test the installation",
+    "status": "completed",
+    "priority": "medium",
+    "id": "4"
+  }
+]

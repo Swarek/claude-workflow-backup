@@ -1,0 +1,50 @@
+[
+  {
+    "content": "Remove OODA loop references from Universal Adaptive Framework section",
+    "status": "completed",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Replace OODA personas (Observer, Orient, Decide, Act) with regular agent names",
+    "status": "completed",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Update agent descriptions to remove OODA phase references",
+    "status": "completed",
+    "priority": "high",
+    "id": "3"
+  },
+  {
+    "content": "Remove OODA loop variables and configuration references",
+    "status": "completed",
+    "priority": "medium",
+    "id": "4"
+  },
+  {
+    "content": "Update workflow descriptions to remove OODA loop integration",
+    "status": "completed",
+    "priority": "medium",
+    "id": "5"
+  },
+  {
+    "content": "Update validation criteria to remove OODA loop requirements",
+    "status": "completed",
+    "priority": "medium",
+    "id": "6"
+  },
+  {
+    "content": "Update directory structure references to remove OODA components",
+    "status": "completed",
+    "priority": "low",
+    "id": "7"
+  },
+  {
+    "content": "Validate all changes maintain functionality without OODA references",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "8"
+  }
+]

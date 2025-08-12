@@ -1,0 +1,50 @@
+[
+  {
+    "content": "Gather current MATIC price data, market cap, and trading metrics",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Research Polygon zkEVM development, milestones, and adoption metrics",
+    "status": "pending",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Analyze Layer 2 ecosystem adoption and competitive positioning",
+    "status": "pending",
+    "priority": "high",
+    "id": "3"
+  },
+  {
+    "content": "Investigate enterprise partnerships and business development",
+    "status": "pending",
+    "priority": "high",
+    "id": "4"
+  },
+  {
+    "content": "Collect technical analysis data and chart patterns",
+    "status": "pending",
+    "priority": "medium",
+    "id": "5"
+  },
+  {
+    "content": "Assess market sentiment from news and social media",
+    "status": "pending",
+    "priority": "medium",
+    "id": "6"
+  },
+  {
+    "content": "Evaluate risks and competitive threats",
+    "status": "pending",
+    "priority": "medium",
+    "id": "7"
+  },
+  {
+    "content": "Compile comprehensive analysis report",
+    "status": "pending",
+    "priority": "high",
+    "id": "8"
+  }
+]

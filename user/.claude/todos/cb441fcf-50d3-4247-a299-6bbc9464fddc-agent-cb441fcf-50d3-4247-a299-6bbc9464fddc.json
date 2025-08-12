@@ -1,0 +1,26 @@
+[
+  {
+    "content": "Analyze general_space structure and business context",
+    "status": "completed",
+    "priority": "high",
+    "id": "analyze-workspace"
+  },
+  {
+    "content": "Identify key business areas and tools",
+    "status": "completed",
+    "priority": "high",
+    "id": "identify-business-areas"
+  },
+  {
+    "content": "Understand workflows and integrations",
+    "status": "completed",
+    "priority": "high",
+    "id": "understand-workflows"
+  },
+  {
+    "content": "Summarize business profile and activities",
+    "status": "completed",
+    "priority": "high",
+    "id": "summarize-findings"
+  }
+]

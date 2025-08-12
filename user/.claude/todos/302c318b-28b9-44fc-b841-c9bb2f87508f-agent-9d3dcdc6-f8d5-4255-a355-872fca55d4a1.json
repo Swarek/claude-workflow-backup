@@ -1,0 +1,50 @@
+[
+  {
+    "content": "Gather current DOT price data, market cap, and basic trading metrics",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Research parachain activity - active parachains, auction results, and ecosystem developments",
+    "status": "pending",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Analyze cross-chain metrics - XCM usage, interoperability stats, and bridge activity",
+    "status": "pending",
+    "priority": "high",
+    "id": "3"
+  },
+  {
+    "content": "Examine DOT staking metrics - staking ratio, validator count, and rewards",
+    "status": "pending",
+    "priority": "high",
+    "id": "4"
+  },
+  {
+    "content": "Collect recent news and developments affecting Polkadot ecosystem",
+    "status": "pending",
+    "priority": "medium",
+    "id": "5"
+  },
+  {
+    "content": "Perform technical analysis of DOT price movements and trends",
+    "status": "pending",
+    "priority": "medium",
+    "id": "6"
+  },
+  {
+    "content": "Assess risks and competitive landscape for Polkadot",
+    "status": "pending",
+    "priority": "medium",
+    "id": "7"
+  },
+  {
+    "content": "Compile comprehensive analysis report with all findings",
+    "status": "pending",
+    "priority": "high",
+    "id": "8"
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "content": "Configurer le système de suivi pour 10 agents parallèles",
+    "status": "completed",
+    "priority": "high",
+    "id": "setup-tracking"
+  },
+  {
+    "content": "Rechercher le contexte marché de la restauration en France",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "market-context"
+  },
+  {
+    "content": "Agent 1: Enrichissement Rosaparks - Burgers gourmet (17 employés)",
+    "status": "pending",
+    "priority": "high",
+    "id": "agent-rosaparks"
+  },
+  {
+    "content": "Agent 2: Enrichissement Mistinguett - Restaurant parisien (13 employés)",
+    "status": "pending",
+    "priority": "high",
+    "id": "agent-mistinguett"
+  },
+  {
+    "content": "Agent 3: Enrichissement Autogrill - Restauration voyage (32,000 employés)",
+    "status": "pending",
+    "priority": "high",
+    "id": "agent-autogrill"
+  },
+  {
+    "content": "Agent 4: Enrichissement Sunnset - Traiteur événements (2 employés)",
+    "status": "pending",
+    "priority": "high",
+    "id": "agent-sunnset"
+  },
+  {
+    "content": "Agent 5: Enrichissement Arcturus Group - Groupe restauration (2 employés)",
+    "status": "pending",
+    "priority": "high",
+    "id": "agent-arcturus"
+  },
+  {
+    "content": "Agent 6: Enrichissement Hansel et Bretzel Biergarten - Concept allemand (2 employés)",
+    "status": "pending",
+    "priority": "high",
+    "id": "agent-hansel"
+  },
+  {
+    "content": "Agent 7: Enrichissement Buffalo Grill - Chaîne steakhouse (7,800 employés)",
+    "status": "pending",
+    "priority": "high",
+    "id": "agent-buffalo"
+  },
+  {
+    "content": "Agent 8: Enrichissement MRS Groupe - Restauration d'entreprise (230 employés)",
+    "status": "pending",
+    "priority": "high",
+    "id": "agent-mrs"
+  },
+  {
+    "content": "Agent 9: Enrichissement matsuri - Restaurants japonais (290 employés)",
+    "status": "pending",
+    "priority": "high",
+    "id": "agent-matsuri"
+  },
+  {
+    "content": "Agent 10: Enrichissement La Robe & la Mousse - Bar à bières (1 employé)",
+    "status": "pending",
+    "priority": "high",
+    "id": "agent-robe-mousse"
+  },
+  {
+    "content": "Consolider tous les résultats des agents",
+    "status": "pending",
+    "priority": "high",
+    "id": "consolidation"
+  },
+  {
+    "content": "Créer le fichier CSV enrichissement_groupe_2.csv avec tous les résultats",
+    "status": "pending",
+    "priority": "high",
+    "id": "csv-creation"
+  },
+  {
+    "content": "Analyser les tendances et insights inter-entreprises",
+    "status": "pending",
+    "priority": "medium",
+    "id": "cross-analysis"
+  },
+  {
+    "content": "Générer le rapport final consolidé",
+    "status": "pending",
+    "priority": "medium",
+    "id": "final-report"
+  }
+]

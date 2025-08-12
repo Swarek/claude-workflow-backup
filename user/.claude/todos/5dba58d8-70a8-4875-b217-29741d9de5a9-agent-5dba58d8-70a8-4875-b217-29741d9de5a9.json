@@ -1,0 +1,17 @@
+[
+  {
+    "content": "Corriger la gestion des langues dans mohom_agent_v2.md",
+    "status": "completed",
+    "id": "1"
+  },
+  {
+    "content": "Ajouter les variations multilingues dans variations.yaml",
+    "status": "completed",
+    "id": "2"
+  },
+  {
+    "content": "Mettre à jour la fiche de tests avec test multilingue",
+    "status": "completed",
+    "id": "3"
+  }
+]

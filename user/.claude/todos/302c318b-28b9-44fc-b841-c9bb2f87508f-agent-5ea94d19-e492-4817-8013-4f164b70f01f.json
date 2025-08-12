@@ -1,0 +1,38 @@
+[
+  {
+    "content": "Gather current DOGE price data, market cap, and trading volume from major exchanges",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Research recent social sentiment and community activity around Dogecoin",
+    "status": "pending",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Analyze whale activity and large transaction patterns for DOGE",
+    "status": "pending",
+    "priority": "high",
+    "id": "3"
+  },
+  {
+    "content": "Examine technical price patterns and chart analysis",
+    "status": "pending",
+    "priority": "medium",
+    "id": "4"
+  },
+  {
+    "content": "Research recent news and developments affecting DOGE",
+    "status": "pending",
+    "priority": "medium",
+    "id": "5"
+  },
+  {
+    "content": "Compile comprehensive analysis report with risk assessment",
+    "status": "pending",
+    "priority": "high",
+    "id": "6"
+  }
+]

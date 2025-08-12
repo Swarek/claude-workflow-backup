@@ -1,0 +1,26 @@
+[
+  {
+    "content": "Assouplir les règles de gestion des dates dans GUARDRAILS",
+    "status": "completed",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Ajouter détection d'erreurs vocales dans TONE",
+    "status": "completed",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Améliorer la fluidité conversationnelle dans GOAL",
+    "status": "completed",
+    "priority": "medium",
+    "id": "3"
+  },
+  {
+    "content": "Enrichir le fichier variations.yaml avec plus d'options",
+    "status": "completed",
+    "priority": "medium",
+    "id": "4"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "content": "Gather current ETH price data, market cap, trading volume, and recent price action",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "eth_price_data"
+  },
+  {
+    "content": "Research DeFi metrics including TVL, DEX volumes, lending protocols, and yield farming data",
+    "status": "pending",
+    "priority": "high",
+    "id": "defi_metrics"
+  },
+  {
+    "content": "Collect Ethereum staking statistics, validator count, staking rewards, and liquid staking trends",
+    "status": "pending",
+    "priority": "high",
+    "id": "staking_data"
+  },
+  {
+    "content": "Analyze technical indicators, chart patterns, support/resistance levels, and momentum indicators",
+    "status": "pending",
+    "priority": "high",
+    "id": "technical_analysis"
+  },
+  {
+    "content": "Research Shanghai upgrade impact on staking withdrawals, network activity, and price dynamics",
+    "status": "pending",
+    "priority": "high",
+    "id": "shanghai_impact"
+  },
+  {
+    "content": "Analyze current market sentiment, news flow, and institutional activity around Ethereum",
+    "status": "pending",
+    "priority": "medium",
+    "id": "market_sentiment"
+  },
+  {
+    "content": "Compile comprehensive analysis report with all findings and insights",
+    "status": "pending",
+    "priority": "medium",
+    "id": "compile_report"
+  }
+]

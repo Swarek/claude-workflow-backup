@@ -1,0 +1,44 @@
+[
+  {
+    "content": "Gather current Cardano price data and market metrics",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Research Cardano development activity and GitHub metrics",
+    "status": "pending",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Analyze Cardano DeFi ecosystem growth and TVL metrics",
+    "status": "pending",
+    "priority": "high",
+    "id": "3"
+  },
+  {
+    "content": "Investigate Cardano staking metrics and pool statistics",
+    "status": "pending",
+    "priority": "high",
+    "id": "4"
+  },
+  {
+    "content": "Collect recent news and developments affecting ADA",
+    "status": "pending",
+    "priority": "medium",
+    "id": "5"
+  },
+  {
+    "content": "Perform technical analysis of ADA price charts",
+    "status": "pending",
+    "priority": "medium",
+    "id": "6"
+  },
+  {
+    "content": "Compile comprehensive analysis report",
+    "status": "pending",
+    "priority": "high",
+    "id": "7"
+  }
+]

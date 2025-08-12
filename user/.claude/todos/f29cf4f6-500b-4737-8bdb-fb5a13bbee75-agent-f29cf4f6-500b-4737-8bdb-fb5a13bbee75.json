@@ -1,0 +1,122 @@
+[
+  {
+    "content": "Analyser et répondre à Alexandre (BRENDY'S CAFE) - 3 réponses déjà",
+    "status": "pending",
+    "priority": "high",
+    "id": "urgent-1"
+  },
+  {
+    "content": "Relancer Nicolas Gallmann (MOHOM) - Dernière réponse 15/07",
+    "status": "pending",
+    "priority": "high",
+    "id": "urgent-2"
+  },
+  {
+    "content": "Traiter conversation Aurore (PANORAMA) - 3 échanges, dernier 10/07",
+    "status": "pending",
+    "priority": "high",
+    "id": "high-1"
+  },
+  {
+    "content": "Analyser potentiel Camilla Girardi (PIC Group) - Directrice, 170 employés",
+    "status": "pending",
+    "priority": "high",
+    "id": "high-2"
+  },
+  {
+    "content": "Finir Documentation Commerciale Peerlab et l'envoyer (clarifier quel hôtel suisse/appel Fireflies)",
+    "status": "pending",
+    "priority": "high",
+    "id": "doc-1"
+  },
+  {
+    "content": "Créer Agent démo Brendy's Cafe pour Alexandre (lead HOT score 76/100)",
+    "status": "pending",
+    "priority": "high",
+    "id": "demo-1"
+  },
+  {
+    "content": "Créer Agent démo Basilic & Co pour Fabrice",
+    "status": "pending",
+    "priority": "medium",
+    "id": "demo-2"
+  },
+  {
+    "content": "Faire vidéo de présentation (identifier qui l'a demandé sur Instantly)",
+    "status": "pending",
+    "priority": "medium",
+    "id": "video-1"
+  },
+  {
+    "content": "Suivre Fabrice Fruoco (Basilic & Co) - 280 employés, DG",
+    "status": "pending",
+    "priority": "medium",
+    "id": "lead-1"
+  },
+  {
+    "content": "Relancer Jacques-Henri Strubel (L'Alsacien) - Président Co-fondateur",
+    "status": "pending",
+    "priority": "medium",
+    "id": "lead-2"
+  },
+  {
+    "content": "Analyser Guillaume Aroule (Gimmy) - Sales, 13 employés",
+    "status": "pending",
+    "priority": "medium",
+    "id": "lead-3"
+  },
+  {
+    "content": "Contact Thibault Cuilleret (Tandoor Club) - Dir. Opérations",
+    "status": "pending",
+    "priority": "medium",
+    "id": "lead-4"
+  },
+  {
+    "content": "Suivre Mathieu Muratet (La Halle aux Grains) - Directeur & Associé",
+    "status": "pending",
+    "priority": "medium",
+    "id": "lead-5"
+  },
+  {
+    "content": "Relancer Eren Arslan (Ar Preti) - 23 employés, Metz",
+    "status": "pending",
+    "priority": "medium",
+    "id": "lead-6"
+  },
+  {
+    "content": "Analyser Henri Marveaux (Quick) - 4500 employés, gros potentiel",
+    "status": "pending",
+    "priority": "medium",
+    "id": "lead-7"
+  },
+  {
+    "content": "Préparer mini-démos personnalisées pour tous les leads non relancés",
+    "status": "pending",
+    "priority": "low",
+    "id": "demos-bulk"
+  },
+  {
+    "content": "Vérifier nouveaux leads Instantly",
+    "status": "completed",
+    "priority": "medium",
+    "id": "daily-1"
+  },
+  {
+    "content": "Analyser conversations prioritaires",
+    "status": "pending",
+    "priority": "medium",
+    "id": "daily-2"
+  },
+  {
+    "content": "Sync données CRM → Neo4j",
+    "status": "pending",
+    "priority": "medium",
+    "id": "daily-3"
+  },
+  {
+    "content": "Revue des métriques de conversion",
+    "status": "pending",
+    "priority": "medium",
+    "id": "daily-4"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "content": "[URGENT] Finir Documentation Commerciale Peerlab pour Stéphane Reumont (@brp.ch) - Hôtel Suisse #lead #doc",
+    "status": "pending",
+    "priority": "high",
+    "id": "doc-peerlab-hotel-suisse"
+  },
+  {
+    "content": "Créer Agent Brendy's pour demo Alexandre Sapranoff (brendy's cafe) - Lead HOT #lead #demo #urgent",
+    "status": "pending",
+    "priority": "high",
+    "id": "agent-brendys"
+  },
+  {
+    "content": "Créer Agent Basilic and Co pour demo Fabrice Fruoco - Lead WARM #lead #demo",
+    "status": "pending",
+    "priority": "high",
+    "id": "agent-basilic"
+  },
+  {
+    "content": "[RECHERCHE TERMINÉE] Aucune demande vidéo trouvée - Créer vidéo générique de présentation #lead #video",
+    "status": "pending",
+    "priority": "medium",
+    "id": "video-presentation"
+  },
+  {
+    "content": "Préparer mini demos personnalisées pour leads non relancés (après tâches prioritaires) #lead #demo #batch",
+    "status": "pending",
+    "priority": "low",
+    "id": "mini-demos-leads"
+  },
+  {
+    "content": "[BUG] Investiguer problème API Instantly - emails Guillaume Aroule non récupérables #bug #instantly",
+    "status": "pending",
+    "priority": "medium",
+    "id": "bug-api-guillaume"
+  }
+]

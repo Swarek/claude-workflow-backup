@@ -1,0 +1,26 @@
+[
+  {
+    "content": "Trouver et récupérer 30 leads depuis la source de données",
+    "status": "completed",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Diviser les 30 leads en 3 groupes de 10 entreprises",
+    "status": "completed",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Lancer 3 company-enrichment-parallel-orchestrator en parallèle",
+    "status": "completed",
+    "priority": "high",
+    "id": "3"
+  },
+  {
+    "content": "Vérifier que les enrichissements sont écrits dans le CSV",
+    "status": "in_progress",
+    "priority": "medium",
+    "id": "4"
+  }
+]

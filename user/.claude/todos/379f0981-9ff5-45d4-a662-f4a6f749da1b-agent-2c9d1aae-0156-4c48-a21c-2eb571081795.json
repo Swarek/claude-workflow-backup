@@ -1,0 +1,86 @@
+[
+  {
+    "content": "Gather market context for French restaurant and food service industry",
+    "status": "completed",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Deploy company-enrichment-expert for Rosaparks",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Deploy company-enrichment-expert for Mistinguett",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "3"
+  },
+  {
+    "content": "Deploy company-enrichment-expert for Autogrill",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "4"
+  },
+  {
+    "content": "Deploy company-enrichment-expert for Sunnset",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "5"
+  },
+  {
+    "content": "Deploy company-enrichment-expert for Arcturus Group",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "6"
+  },
+  {
+    "content": "Deploy company-enrichment-expert for Hansel et Bretzel Biergarten",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "7"
+  },
+  {
+    "content": "Deploy company-enrichment-expert for Buffalo Grill",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "8"
+  },
+  {
+    "content": "Deploy company-enrichment-expert for MRS Groupe",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "9"
+  },
+  {
+    "content": "Deploy company-enrichment-expert for matsuri",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "10"
+  },
+  {
+    "content": "Deploy company-enrichment-expert for La Robe & la Mousse",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "11"
+  },
+  {
+    "content": "Consolidate all research results into CSV file",
+    "status": "pending",
+    "priority": "high",
+    "id": "12"
+  },
+  {
+    "content": "Generate cross-company analysis and strategic insights",
+    "status": "pending",
+    "priority": "high",
+    "id": "13"
+  },
+  {
+    "content": "Create final consolidated intelligence report",
+    "status": "pending",
+    "priority": "high",
+    "id": "14"
+  }
+]

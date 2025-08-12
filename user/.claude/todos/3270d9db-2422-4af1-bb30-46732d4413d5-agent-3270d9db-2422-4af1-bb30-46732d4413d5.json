@@ -1,0 +1,32 @@
+[
+  {
+    "content": "Install Python dependencies for zep-memory",
+    "status": "completed",
+    "priority": "high",
+    "id": "install-python-deps"
+  },
+  {
+    "content": "Start Zep Docker service",
+    "status": "completed",
+    "priority": "high",
+    "id": "start-zep-docker"
+  },
+  {
+    "content": "Create notification directory",
+    "status": "completed",
+    "priority": "medium",
+    "id": "create-notification-dir"
+  },
+  {
+    "content": "Test manual sync functionality",
+    "status": "completed",
+    "priority": "high",
+    "id": "test-manual-sync"
+  },
+  {
+    "content": "Run actual sync to fetch CRM data",
+    "status": "completed",
+    "priority": "high",
+    "id": "run-actual-sync"
+  }
+]

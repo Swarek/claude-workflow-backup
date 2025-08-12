@@ -1,0 +1,50 @@
+[
+  {
+    "content": "Créer le dossier .claude/agents local au projet",
+    "status": "completed",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Supprimer les agents créés par erreur dans ~/.claude/agents",
+    "status": "completed",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Convertir Scene Director en agent local",
+    "status": "completed",
+    "priority": "high",
+    "id": "3"
+  },
+  {
+    "content": "Convertir Cinematographer en agent local",
+    "status": "completed",
+    "priority": "high",
+    "id": "4"
+  },
+  {
+    "content": "Convertir Visual Stylist en agent local",
+    "status": "completed",
+    "priority": "high",
+    "id": "5"
+  },
+  {
+    "content": "Convertir Motion Choreographer en agent local",
+    "status": "completed",
+    "priority": "medium",
+    "id": "6"
+  },
+  {
+    "content": "Convertir Continuity Supervisor en agent local",
+    "status": "completed",
+    "priority": "medium",
+    "id": "7"
+  },
+  {
+    "content": "Convertir Technical Optimizer en agent local",
+    "status": "completed",
+    "priority": "medium",
+    "id": "8"
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "content": "Analyser et synthétiser les 9 vidéos d'Anthropic",
+    "status": "completed",
+    "priority": "high",
+    "id": "analyze-videos"
+  },
+  {
+    "content": "Créer un document de référence des meilleures pratiques Claude Code",
+    "status": "completed",
+    "priority": "high",
+    "id": "create-best-practices-doc"
+  },
+  {
+    "content": "Ajouter section Techniques Avancées 2025 dans CLAUDE_CODE_BEST_PRACTICES.md",
+    "status": "completed",
+    "priority": "high",
+    "id": "extend-existing-guide"
+  },
+  {
+    "content": "Mettre à jour CLAUDE.md avec les nouvelles pratiques",
+    "status": "completed",
+    "priority": "high",
+    "id": "update-claude-md"
+  },
+  {
+    "content": "Optimiser les commandes slash existantes",
+    "status": "completed",
+    "priority": "medium",
+    "id": "update-commands"
+  },
+  {
+    "content": "Créer de nouvelles commandes basées sur les conseils",
+    "status": "completed",
+    "priority": "medium",
+    "id": "create-new-commands"
+  },
+  {
+    "content": "Créer PROMPT_BEST_PRACTICES.md avec guide complet",
+    "status": "completed",
+    "priority": "high",
+    "id": "create-prompt-guide"
+  },
+  {
+    "content": "Refactorer AGENT_BEST_PRACTICES.md pour sub-agents Claude Code",
+    "status": "completed",
+    "priority": "high",
+    "id": "refactor-agent-guide"
+  },
+  {
+    "content": "Améliorer claude-code-slash-commands-expert pour 100% best practices",
+    "status": "completed",
+    "priority": "high",
+    "id": "improve-slash-expert"
+  }
+]

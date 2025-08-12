@@ -1,0 +1,26 @@
+[
+  {
+    "content": "Read current CLAUDE.md file to understand structure",
+    "status": "completed",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Remove OODA loop references and core OODA personas",
+    "status": "completed",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Update Universal Process Pattern to work without OODA",
+    "status": "completed",
+    "priority": "high",
+    "id": "3"
+  },
+  {
+    "content": "Validate file coherence and remaining functionality",
+    "status": "completed",
+    "priority": "medium",
+    "id": "4"
+  }
+]

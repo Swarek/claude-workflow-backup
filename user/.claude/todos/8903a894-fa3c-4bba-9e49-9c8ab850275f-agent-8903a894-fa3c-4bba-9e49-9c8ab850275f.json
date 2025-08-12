@@ -1,0 +1,20 @@
+[
+  {
+    "content": "Réduire le nombre d'outils de 6 à 4",
+    "status": "completed",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Ajuster le ton pour être plus professionnel",
+    "status": "completed",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Ajuster les critical reminders",
+    "status": "completed",
+    "priority": "medium",
+    "id": "3"
+  }
+]

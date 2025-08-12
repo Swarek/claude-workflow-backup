@@ -1,0 +1,20 @@
+[
+  {
+    "content": "Améliorer la section Plan Mode Structure pour mettre en avant la parallélisation",
+    "status": "completed",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Ajouter exemples concrets de lancements parallèles avec nombre d'agents",
+    "status": "completed",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Valider les changements avec task-completion-validator",
+    "status": "completed",
+    "priority": "medium",
+    "id": "3"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "content": "Gather market context and industry trends for restaurant/food service sector",
+    "status": "completed",
+    "priority": "high",
+    "id": "market-context"
+  },
+  {
+    "content": "Enrich Rosaparks - Burgers/restaurants - Fathi Hadj-Henni",
+    "status": "completed",
+    "priority": "high",
+    "id": "company-1-rosaparks"
+  },
+  {
+    "content": "Enrich Mistinguett - Restaurants - Germain Paul-Petit",
+    "status": "completed",
+    "priority": "high",
+    "id": "company-2-mistinguett"
+  },
+  {
+    "content": "Enrich Autogrill - Food & beverage/travel dining - Mauro Lovascio",
+    "status": "completed",
+    "priority": "high",
+    "id": "company-3-autogrill"
+  },
+  {
+    "content": "Enrich Sunnset - Catering/appetizers - Caroline Mons",
+    "status": "completed",
+    "priority": "high",
+    "id": "company-4-sunnset"
+  },
+  {
+    "content": "Enrich Arcturus Group - Restaurants - Alain Jung",
+    "status": "completed",
+    "priority": "high",
+    "id": "company-5-arcturus"
+  },
+  {
+    "content": "Enrich Hansel et Bretzel Biergarten - Restaurants - Fabian Brillaud",
+    "status": "completed",
+    "priority": "high",
+    "id": "company-6-hansel"
+  },
+  {
+    "content": "Enrich Buffalo Grill - Restaurants/steakhouse - Jean-Pierre Drayton",
+    "status": "completed",
+    "priority": "high",
+    "id": "company-7-buffalo"
+  },
+  {
+    "content": "Enrich MRS Groupe - Corporate catering - Maxence Chevalier",
+    "status": "completed",
+    "priority": "high",
+    "id": "company-8-mrs"
+  },
+  {
+    "content": "Enrich Matsuri - Japanese restaurants - Christophe Tinot",
+    "status": "completed",
+    "priority": "high",
+    "id": "company-9-matsuri"
+  },
+  {
+    "content": "Enrich La Robe & la Mousse - Restaurants - Romain Thieffry",
+    "status": "completed",
+    "priority": "high",
+    "id": "company-10-larobe"
+  },
+  {
+    "content": "Consolidate all research results and create CSV file",
+    "status": "completed",
+    "priority": "high",
+    "id": "consolidate-results"
+  },
+  {
+    "content": "Perform cross-company analysis and generate strategic insights",
+    "status": "completed",
+    "priority": "high",
+    "id": "cross-analysis"
+  }
+]

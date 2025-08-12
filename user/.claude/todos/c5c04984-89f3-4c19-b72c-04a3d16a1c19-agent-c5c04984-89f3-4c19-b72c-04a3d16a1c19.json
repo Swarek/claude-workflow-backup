@@ -1,0 +1,26 @@
+[
+  {
+    "content": "Analyse complète de claude_instantly terminée",
+    "status": "completed",
+    "priority": "high",
+    "id": "analyze-complete"
+  },
+  {
+    "content": "Créer un README.md complet et factuel pour claude_instantly",
+    "status": "completed",
+    "priority": "high",
+    "id": "create-readme"
+  },
+  {
+    "content": "Documenter toutes les fonctionnalités découvertes",
+    "status": "completed",
+    "priority": "high",
+    "id": "document-features"
+  },
+  {
+    "content": "Vérifier que tout est 100% factuel, aucun mensonge",
+    "status": "completed",
+    "priority": "high",
+    "id": "verify-accuracy"
+  }
+]

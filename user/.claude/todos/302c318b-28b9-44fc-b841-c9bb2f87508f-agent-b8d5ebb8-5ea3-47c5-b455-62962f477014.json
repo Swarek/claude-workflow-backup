@@ -1,0 +1,38 @@
+[
+  {
+    "content": "Gather current Bitcoin price data, market cap, trading volume, and price movements (24h/7d/30d)",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "btc_price_data"
+  },
+  {
+    "content": "Collect technical indicators data (RSI, MACD, Bollinger Bands, support/resistance levels)",
+    "status": "pending",
+    "priority": "high",
+    "id": "btc_technical_analysis"
+  },
+  {
+    "content": "Research recent Bitcoin news and analyze market sentiment",
+    "status": "pending",
+    "priority": "high",
+    "id": "btc_news_sentiment"
+  },
+  {
+    "content": "Analyze Bitcoin market dominance and competitive landscape",
+    "status": "pending",
+    "priority": "medium",
+    "id": "btc_market_dominance"
+  },
+  {
+    "content": "Evaluate current risks and investment outlook for Bitcoin",
+    "status": "pending",
+    "priority": "high",
+    "id": "btc_risk_assessment"
+  },
+  {
+    "content": "Compile comprehensive Bitcoin analysis report with all findings",
+    "status": "pending",
+    "priority": "high",
+    "id": "btc_report_generation"
+  }
+]

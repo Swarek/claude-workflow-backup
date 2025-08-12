@@ -1,0 +1,86 @@
+[
+  {
+    "content": "Gather current market context for restaurant/hospitality industry to inform company analysis",
+    "status": "completed",
+    "priority": "high",
+    "id": "setup-market-context"
+  },
+  {
+    "content": "Deploy company-enrichment-expert for IMPACT RESTAURATION analysis",
+    "status": "completed",
+    "priority": "high",
+    "id": "launch-impact-restauration"
+  },
+  {
+    "content": "Deploy company-enrichment-expert for For True Foodies Only Inc. analysis",
+    "status": "completed",
+    "priority": "high",
+    "id": "launch-true-foodies"
+  },
+  {
+    "content": "Deploy company-enrichment-expert for Barrière analysis",
+    "status": "completed",
+    "priority": "high",
+    "id": "launch-barriere"
+  },
+  {
+    "content": "Deploy company-enrichment-expert for DAROCO GROUP analysis",
+    "status": "completed",
+    "priority": "high",
+    "id": "launch-daroco"
+  },
+  {
+    "content": "Deploy company-enrichment-expert for BAGELSTEIN analysis",
+    "status": "completed",
+    "priority": "high",
+    "id": "launch-bagelstein"
+  },
+  {
+    "content": "Deploy company-enrichment-expert for McDonald's analysis",
+    "status": "completed",
+    "priority": "high",
+    "id": "launch-mcdonalds"
+  },
+  {
+    "content": "Deploy company-enrichment-expert for Chai Vincent analysis",
+    "status": "completed",
+    "priority": "high",
+    "id": "launch-chai-vincent"
+  },
+  {
+    "content": "Deploy company-enrichment-expert for Groupe Delineo analysis",
+    "status": "completed",
+    "priority": "high",
+    "id": "launch-delineo"
+  },
+  {
+    "content": "Deploy company-enrichment-expert for Four Seasons Hotels and Resorts analysis",
+    "status": "completed",
+    "priority": "high",
+    "id": "launch-four-seasons"
+  },
+  {
+    "content": "Deploy company-enrichment-expert for Manitas - Café céramique analysis",
+    "status": "completed",
+    "priority": "high",
+    "id": "launch-manitas"
+  },
+  {
+    "content": "Consolidate all 10 company research reports into comprehensive intelligence report",
+    "status": "completed",
+    "priority": "high",
+    "id": "consolidate-results"
+  },
+  {
+    "content": "Perform cross-company pattern analysis and competitive landscape mapping",
+    "status": "completed",
+    "priority": "high",
+    "id": "cross-company-analysis"
+  },
+  {
+    "content": "Generate strategic recommendations and prioritization framework",
+    "status": "completed",
+    "priority": "high",
+    "id": "strategic-recommendations"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "content": "Analyser toutes les techniques développées dans creating_prompts",
+    "status": "completed",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Comprendre l'évolution d'Emma v13 à v20.10",
+    "status": "completed",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Synthétiser les best practices du ELEVENLABS_MASTER_PROMPT_V1.md",
+    "status": "completed",
+    "priority": "high",
+    "id": "3"
+  },
+  {
+    "content": "Créer documentation unifiant recherche 2025 + expérience terrain",
+    "status": "completed",
+    "priority": "high",
+    "id": "4"
+  }
+]

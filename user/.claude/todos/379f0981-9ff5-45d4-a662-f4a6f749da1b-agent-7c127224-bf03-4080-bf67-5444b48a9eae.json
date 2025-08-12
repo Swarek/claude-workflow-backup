@@ -1,0 +1,86 @@
+[
+  {
+    "content": "Configuration initiale et recherche de contexte marché",
+    "status": "completed",
+    "priority": "high",
+    "id": "setup"
+  },
+  {
+    "content": "Lancement des 10 agents company-enrichment-expert en parallèle",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "parallel-launch"
+  },
+  {
+    "content": "Suivi enrichissement IMPACT RESTAURATION",
+    "status": "pending",
+    "priority": "medium",
+    "id": "monitor-impact"
+  },
+  {
+    "content": "Suivi enrichissement For True Foodies Only Inc.",
+    "status": "pending",
+    "priority": "medium",
+    "id": "monitor-foodies"
+  },
+  {
+    "content": "Suivi enrichissement Barrière",
+    "status": "pending",
+    "priority": "medium",
+    "id": "monitor-barriere"
+  },
+  {
+    "content": "Suivi enrichissement DAROCO GROUP",
+    "status": "pending",
+    "priority": "medium",
+    "id": "monitor-daroco"
+  },
+  {
+    "content": "Suivi enrichissement BAGELSTEIN",
+    "status": "pending",
+    "priority": "medium",
+    "id": "monitor-bagelstein"
+  },
+  {
+    "content": "Suivi enrichissement McDonald's",
+    "status": "pending",
+    "priority": "medium",
+    "id": "monitor-mcdonalds"
+  },
+  {
+    "content": "Suivi enrichissement Chai Vincent",
+    "status": "pending",
+    "priority": "medium",
+    "id": "monitor-chai"
+  },
+  {
+    "content": "Suivi enrichissement Groupe Delineo",
+    "status": "pending",
+    "priority": "medium",
+    "id": "monitor-delineo"
+  },
+  {
+    "content": "Suivi enrichissement Four Seasons Hotels and Resorts",
+    "status": "pending",
+    "priority": "medium",
+    "id": "monitor-fourseasons"
+  },
+  {
+    "content": "Suivi enrichissement Manitas - Café céramique",
+    "status": "pending",
+    "priority": "medium",
+    "id": "monitor-manitas"
+  },
+  {
+    "content": "Consolidation des résultats et création du CSV",
+    "status": "pending",
+    "priority": "high",
+    "id": "consolidation"
+  },
+  {
+    "content": "Analyse croisée et génération du rapport final",
+    "status": "pending",
+    "priority": "high",
+    "id": "analysis"
+  }
+]

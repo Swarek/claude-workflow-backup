@@ -1,0 +1,62 @@
+[
+  {
+    "content": "Launch crypto-researcher agent for Bitcoin (BTC) analysis in English - market trends, technical indicators, price movements",
+    "status": "completed",
+    "priority": "high",
+    "id": "btc-analysis"
+  },
+  {
+    "content": "Launch crypto-research agent for Ethereum (ETH) analysis in French - comprehensive market assessment",
+    "status": "completed",
+    "priority": "high",
+    "id": "eth-analysis"
+  },
+  {
+    "content": "Launch crypto-researcher agent for Binance Coin (BNB) analysis in English - ecosystem and utility analysis",
+    "status": "completed",
+    "priority": "high",
+    "id": "bnb-analysis"
+  },
+  {
+    "content": "Launch crypto-research agent for Solana (SOL) analysis in French - network performance and adoption metrics",
+    "status": "completed",
+    "priority": "high",
+    "id": "sol-analysis"
+  },
+  {
+    "content": "Launch crypto-researcher agent for Ripple (XRP) analysis in English - regulatory impact and institutional adoption",
+    "status": "completed",
+    "priority": "high",
+    "id": "xrp-analysis"
+  },
+  {
+    "content": "Launch crypto-research agent for Cardano (ADA) analysis in French - development progress and smart contract ecosystem",
+    "status": "completed",
+    "priority": "high",
+    "id": "ada-analysis"
+  },
+  {
+    "content": "Launch crypto-researcher agent for Dogecoin (DOGE) analysis in English - community sentiment and market dynamics",
+    "status": "completed",
+    "priority": "high",
+    "id": "doge-analysis"
+  },
+  {
+    "content": "Launch crypto-research agent for Avalanche (AVAX) analysis in French - DeFi ecosystem and network scalability",
+    "status": "completed",
+    "priority": "high",
+    "id": "avax-analysis"
+  },
+  {
+    "content": "Launch crypto-researcher agent for Polkadot (DOT) analysis in English - parachain development and interoperability",
+    "status": "completed",
+    "priority": "high",
+    "id": "dot-analysis"
+  },
+  {
+    "content": "Launch crypto-research agent for Polygon (MATIC) analysis in French - Layer 2 scaling solutions and adoption",
+    "status": "completed",
+    "priority": "high",
+    "id": "matic-analysis"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "content": "Corriger ENVIRONMENT selon doc officielle",
+    "status": "completed",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Corriger GOAL pour être centré utilisateur",
+    "status": "completed",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Corriger TOOLS pour lister actions concrètes",
+    "status": "completed",
+    "priority": "high",
+    "id": "3"
+  },
+  {
+    "content": "Créer documents de clarification",
+    "status": "completed",
+    "priority": "medium",
+    "id": "4"
+  },
+  {
+    "content": "Mettre à jour tous les prompts Emma",
+    "status": "completed",
+    "priority": "high",
+    "id": "5"
+  }
+]

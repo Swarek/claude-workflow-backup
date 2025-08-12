@@ -1,0 +1,92 @@
+[
+  {
+    "content": "Gather market context for hospitality and food service industries",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Launch 10 parallel company-enrichment-expert agents",
+    "status": "pending",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Track completion of agent 1: IMPACT RESTAURATION",
+    "status": "pending",
+    "priority": "medium",
+    "id": "3"
+  },
+  {
+    "content": "Track completion of agent 2: For True Foodies Only Inc.",
+    "status": "pending",
+    "priority": "medium",
+    "id": "4"
+  },
+  {
+    "content": "Track completion of agent 3: Barrière",
+    "status": "pending",
+    "priority": "medium",
+    "id": "5"
+  },
+  {
+    "content": "Track completion of agent 4: DAROCO GROUP",
+    "status": "pending",
+    "priority": "medium",
+    "id": "6"
+  },
+  {
+    "content": "Track completion of agent 5: BAGELSTEIN",
+    "status": "pending",
+    "priority": "medium",
+    "id": "7"
+  },
+  {
+    "content": "Track completion of agent 6: McDonald's",
+    "status": "pending",
+    "priority": "medium",
+    "id": "8"
+  },
+  {
+    "content": "Track completion of agent 7: Chai Vincent",
+    "status": "pending",
+    "priority": "medium",
+    "id": "9"
+  },
+  {
+    "content": "Track completion of agent 8: Groupe Delineo",
+    "status": "pending",
+    "priority": "medium",
+    "id": "10"
+  },
+  {
+    "content": "Track completion of agent 9: Four Seasons Hotels and Resorts",
+    "status": "pending",
+    "priority": "medium",
+    "id": "11"
+  },
+  {
+    "content": "Track completion of agent 10: Manitas",
+    "status": "pending",
+    "priority": "medium",
+    "id": "12"
+  },
+  {
+    "content": "Consolidate all results into enrichissement_groupe_1.csv",
+    "status": "pending",
+    "priority": "high",
+    "id": "13"
+  },
+  {
+    "content": "Perform cross-company analysis and generate insights",
+    "status": "pending",
+    "priority": "high",
+    "id": "14"
+  },
+  {
+    "content": "Create final consolidated intelligence report",
+    "status": "pending",
+    "priority": "high",
+    "id": "15"
+  }
+]

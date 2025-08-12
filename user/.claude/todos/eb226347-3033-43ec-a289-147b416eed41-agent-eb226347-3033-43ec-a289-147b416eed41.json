@@ -1,0 +1,22 @@
+[
+  {
+    "content": "Créer un dossier archive pour les anciens docs",
+    "status": "completed",
+    "id": "1"
+  },
+  {
+    "content": "Déplacer les documents obsolètes",
+    "status": "completed",
+    "id": "2"
+  },
+  {
+    "content": "Corriger SANDBOX_CONFIGURATION.md",
+    "status": "completed",
+    "id": "3"
+  },
+  {
+    "content": "Vérifier la cohérence finale",
+    "status": "completed",
+    "id": "4"
+  }
+]

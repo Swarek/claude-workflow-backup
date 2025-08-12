@@ -1,0 +1,50 @@
+[
+  {
+    "content": "Vérifier les informations générales (adresse, téléphone, email) via /contacts",
+    "status": "completed",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Vérifier tous les types de chambres via les liens /hotel/*",
+    "status": "completed",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Vérifier le centre thermal et spa via /bains/centre-thermal et /spa-cinq-mondes",
+    "status": "completed",
+    "priority": "high",
+    "id": "3"
+  },
+  {
+    "content": "Vérifier les restaurants via /restaurant",
+    "status": "completed",
+    "priority": "high",
+    "id": "4"
+  },
+  {
+    "content": "Vérifier toutes les offres via les liens /offre/*",
+    "status": "completed",
+    "priority": "high",
+    "id": "5"
+  },
+  {
+    "content": "Vérifier les services spécialisés (bike-hotel, grape-escapes)",
+    "status": "completed",
+    "priority": "medium",
+    "id": "6"
+  },
+  {
+    "content": "Vérifier les événements et séminaires via /evenements/*",
+    "status": "completed",
+    "priority": "medium",
+    "id": "7"
+  },
+  {
+    "content": "Créer un nouveau fichier avec uniquement les infos vérifiées",
+    "status": "completed",
+    "priority": "high",
+    "id": "8"
+  }
+]

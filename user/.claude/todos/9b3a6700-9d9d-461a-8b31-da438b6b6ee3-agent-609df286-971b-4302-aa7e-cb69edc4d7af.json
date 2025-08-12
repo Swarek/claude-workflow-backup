@@ -1,0 +1,62 @@
+[
+  {
+    "content": "Analyze The Sandbox (SAND) - gaming/metaverse token with comprehensive market analysis",
+    "status": "completed",
+    "priority": "high",
+    "id": "sand_analysis"
+  },
+  {
+    "content": "Analyze Decentraland (MANA) - virtual world platform token with technical indicators",
+    "status": "completed",
+    "priority": "high",
+    "id": "mana_analysis"
+  },
+  {
+    "content": "Analyze ApeCoin (APE) - NFT ecosystem token with recent developments assessment",
+    "status": "completed",
+    "priority": "high",
+    "id": "ape_analysis"
+  },
+  {
+    "content": "Analyze Shiba Inu (SHIB) - meme coin with ecosystem expansion analysis",
+    "status": "completed",
+    "priority": "high",
+    "id": "shib_analysis"
+  },
+  {
+    "content": "Analyze Internet Computer (ICP) - decentralized internet protocol with risk assessment",
+    "status": "completed",
+    "priority": "high",
+    "id": "icp_analysis"
+  },
+  {
+    "content": "Analyze Flow (FLOW) - blockchain for digital collectibles with market trends",
+    "status": "completed",
+    "priority": "high",
+    "id": "flow_analysis"
+  },
+  {
+    "content": "Analyze MultiversX (EGLD) - high-performance blockchain with technical analysis",
+    "status": "completed",
+    "priority": "high",
+    "id": "egld_analysis"
+  },
+  {
+    "content": "Analyze Harmony (ONE) - cross-chain DeFi platform with current developments",
+    "status": "completed",
+    "priority": "high",
+    "id": "one_analysis"
+  },
+  {
+    "content": "Analyze Zilliqa (ZIL) - sharding blockchain with comprehensive price analysis",
+    "status": "completed",
+    "priority": "high",
+    "id": "zil_analysis"
+  },
+  {
+    "content": "Analyze Enjin Coin (ENJ) - gaming blockchain platform with ecosystem assessment",
+    "status": "completed",
+    "priority": "high",
+    "id": "enj_analysis"
+  }
+]

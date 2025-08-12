@@ -1,0 +1,50 @@
+[
+  {
+    "content": "Gather current SOL price, market cap, trading volume, and recent performance metrics",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "sol_price_market_data"
+  },
+  {
+    "content": "Research Solana network performance metrics including TPS, uptime, transaction costs, and recent network issues",
+    "status": "pending",
+    "priority": "high",
+    "id": "sol_network_performance"
+  },
+  {
+    "content": "Analyze Solana DeFi ecosystem TVL trends, major protocols, and competitive positioning",
+    "status": "pending",
+    "priority": "high",
+    "id": "sol_defi_tvl_analysis"
+  },
+  {
+    "content": "Research ecosystem developments including dApps, developer activity, partnerships, and adoption metrics",
+    "status": "pending",
+    "priority": "medium",
+    "id": "sol_ecosystem_growth"
+  },
+  {
+    "content": "Gather technical indicators, chart patterns, and trading signals for SOL",
+    "status": "pending",
+    "priority": "medium",
+    "id": "sol_technical_analysis"
+  },
+  {
+    "content": "Collect recent news, market sentiment, and community developments",
+    "status": "pending",
+    "priority": "medium",
+    "id": "sol_news_sentiment"
+  },
+  {
+    "content": "Evaluate risks including network stability, competition, regulatory factors",
+    "status": "pending",
+    "priority": "medium",
+    "id": "sol_risk_assessment"
+  },
+  {
+    "content": "Compile comprehensive Solana analysis report with all findings",
+    "status": "pending",
+    "priority": "low",
+    "id": "compile_final_report"
+  }
+]

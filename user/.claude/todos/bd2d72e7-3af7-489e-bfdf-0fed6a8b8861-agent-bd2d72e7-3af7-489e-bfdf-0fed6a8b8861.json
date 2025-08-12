@@ -1,0 +1,38 @@
+[
+  {
+    "content": "Recherche approfondie sur ElevenLabs et agents conversationnels",
+    "status": "completed",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Créer première version du guide",
+    "status": "completed",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Affiner avec questions clarifiantes",
+    "status": "completed",
+    "priority": "medium",
+    "id": "3"
+  },
+  {
+    "content": "Sauvegarder dans temp/Creation_command/",
+    "status": "completed",
+    "priority": "medium",
+    "id": "4"
+  },
+  {
+    "content": "Créer v2 conseils généraux universels",
+    "status": "completed",
+    "priority": "high",
+    "id": "5"
+  },
+  {
+    "content": "Focus sur best practices pures",
+    "status": "completed",
+    "priority": "high",
+    "id": "6"
+  }
+]

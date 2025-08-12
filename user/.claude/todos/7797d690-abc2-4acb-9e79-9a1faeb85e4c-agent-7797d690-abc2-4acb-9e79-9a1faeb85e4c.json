@@ -1,0 +1,32 @@
+[
+  {
+    "content": "Optimiser email-writer.md : convertir en XML, ajouter 3-5 exemples d'emails, compresser à ~80 lignes",
+    "status": "completed",
+    "priority": "high",
+    "id": "optimize-email-writer"
+  },
+  {
+    "content": "Optimiser voice-speaker.md : restructurer avec XML et heuristiques, ajouter exemples",
+    "status": "completed",
+    "priority": "high",
+    "id": "optimize-voice-speaker"
+  },
+  {
+    "content": "Optimiser calendar-manager.md : convertir en XML, ajouter critical reminders",
+    "status": "completed",
+    "priority": "medium",
+    "id": "optimize-calendar-manager"
+  },
+  {
+    "content": "Refondre ultra-research-prompt.md avec structure XML formelle",
+    "status": "completed",
+    "priority": "medium",
+    "id": "optimize-ultra-research"
+  },
+  {
+    "content": "Créer template standard agent-template.md dans .claude/templates/",
+    "status": "completed",
+    "priority": "high",
+    "id": "create-template"
+  }
+]

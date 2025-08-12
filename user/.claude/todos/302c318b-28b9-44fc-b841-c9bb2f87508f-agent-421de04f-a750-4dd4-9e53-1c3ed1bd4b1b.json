@@ -1,0 +1,44 @@
+[
+  {
+    "content": "Gather current Bitcoin price data, market cap, and trading volume from multiple sources",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Collect technical analysis data including moving averages, RSI, MACD, and chart patterns",
+    "status": "pending",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Research recent Bitcoin news and developments affecting market sentiment",
+    "status": "pending",
+    "priority": "high",
+    "id": "3"
+  },
+  {
+    "content": "Analyze institutional activity and market sentiment indicators",
+    "status": "pending",
+    "priority": "medium",
+    "id": "4"
+  },
+  {
+    "content": "Assess regulatory developments and macroeconomic factors",
+    "status": "pending",
+    "priority": "medium",
+    "id": "5"
+  },
+  {
+    "content": "Evaluate technical support/resistance levels and key price indicators",
+    "status": "pending",
+    "priority": "medium",
+    "id": "6"
+  },
+  {
+    "content": "Compile comprehensive analysis report with risk assessment and outlook",
+    "status": "pending",
+    "priority": "high",
+    "id": "7"
+  }
+]

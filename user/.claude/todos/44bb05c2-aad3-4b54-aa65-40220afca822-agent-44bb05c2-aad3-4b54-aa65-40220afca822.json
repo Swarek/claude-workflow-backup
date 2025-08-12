@@ -1,0 +1,26 @@
+[
+  {
+    "content": "Créer le fichier .mcp.json pour configurer Google Calendar MCP",
+    "status": "completed",
+    "priority": "high",
+    "id": "10"
+  },
+  {
+    "content": "Créer l'agent calendar-manager avec accès aux tools MCP Google Calendar",
+    "status": "completed",
+    "priority": "high",
+    "id": "11"
+  },
+  {
+    "content": "Documenter le setup Google OAuth pour l'utilisateur",
+    "status": "completed",
+    "priority": "medium",
+    "id": "12"
+  },
+  {
+    "content": "Tester l'agent calendar-manager avec un exemple",
+    "status": "completed",
+    "priority": "medium",
+    "id": "13"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "content": "Proposer les choix architecturaux avec pour/contre",
+    "status": "completed",
+    "id": "1"
+  },
+  {
+    "content": "Recommander structure de dossiers",
+    "status": "completed",
+    "id": "2"
+  },
+  {
+    "content": "Proposer les routes et pages",
+    "status": "completed",
+    "id": "3"
+  },
+  {
+    "content": "Définir les plans Stripe",
+    "status": "completed",
+    "id": "4"
+  },
+  {
+    "content": "Clarifier la logique métier",
+    "status": "completed",
+    "id": "5"
+  }
+]

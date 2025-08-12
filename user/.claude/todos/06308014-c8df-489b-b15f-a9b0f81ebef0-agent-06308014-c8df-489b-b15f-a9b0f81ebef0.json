@@ -1,0 +1,26 @@
+[
+  {
+    "content": "Corriger la règle Format TTS dans MASTER_OBLIGATIONS.md",
+    "status": "completed",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Ajouter les obligations 12-17 manquantes",
+    "status": "completed",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Compléter les edge cases (seuil 7s, conversion post-simulation)",
+    "status": "completed",
+    "priority": "medium",
+    "id": "3"
+  },
+  {
+    "content": "Enrichir la checklist pré-déploiement",
+    "status": "completed",
+    "priority": "low",
+    "id": "4"
+  }
+]

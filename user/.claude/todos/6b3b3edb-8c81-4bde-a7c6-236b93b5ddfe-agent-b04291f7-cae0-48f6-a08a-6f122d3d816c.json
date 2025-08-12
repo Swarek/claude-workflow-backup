@@ -1,0 +1,80 @@
+[
+  {
+    "content": "Configuration initiale et analyse du marché de la restauration",
+    "status": "completed",
+    "priority": "high",
+    "id": "setup"
+  },
+  {
+    "content": "Enrichissement Pepperico - Agent 1",
+    "status": "completed",
+    "priority": "high",
+    "id": "company1"
+  },
+  {
+    "content": "Enrichissement Camus Camus - Agent 2",
+    "status": "completed",
+    "priority": "high",
+    "id": "company2"
+  },
+  {
+    "content": "Enrichissement Les Assembleurs Garibaldi - Agent 3",
+    "status": "completed",
+    "priority": "high",
+    "id": "company3"
+  },
+  {
+    "content": "Enrichissement Le Scone Café - Agent 4",
+    "status": "completed",
+    "priority": "high",
+    "id": "company4"
+  },
+  {
+    "content": "Enrichissement DNA PARADIS GROUP - Agent 5",
+    "status": "completed",
+    "priority": "high",
+    "id": "company5"
+  },
+  {
+    "content": "Enrichissement L'assiette des Chefs - Agent 6",
+    "status": "completed",
+    "priority": "high",
+    "id": "company6"
+  },
+  {
+    "content": "Enrichissement ProNoïa - Agent 7",
+    "status": "completed",
+    "priority": "high",
+    "id": "company7"
+  },
+  {
+    "content": "Enrichissement Quick - Agent 8",
+    "status": "completed",
+    "priority": "high",
+    "id": "company8"
+  },
+  {
+    "content": "Recherche Apollo Account - Agent 9",
+    "status": "completed",
+    "priority": "medium",
+    "id": "company9"
+  },
+  {
+    "content": "Identification 10ème entreprise - Agent 10",
+    "status": "completed",
+    "priority": "medium",
+    "id": "company10"
+  },
+  {
+    "content": "Consolidation des résultats et analyse croisée",
+    "status": "completed",
+    "priority": "high",
+    "id": "consolidation"
+  },
+  {
+    "content": "Création du fichier CSV enrichissement_groupe3.csv",
+    "status": "completed",
+    "priority": "high",
+    "id": "csv_export"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "content": "Créer un dépôt GitHub temporaire pour les configs Claude",
+    "status": "completed",
+    "id": "8"
+  },
+  {
+    "content": "Copier tous les fichiers .claude et CLAUDE.md",
+    "status": "completed",
+    "id": "9"
+  },
+  {
+    "content": "Commiter et pusher vers GitHub",
+    "status": "completed",
+    "id": "10"
+  }
+]

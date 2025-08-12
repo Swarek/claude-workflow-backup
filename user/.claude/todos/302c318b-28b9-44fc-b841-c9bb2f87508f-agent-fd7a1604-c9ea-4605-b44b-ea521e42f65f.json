@@ -1,0 +1,50 @@
+[
+  {
+    "content": "Gather current BNB price data, market cap, and trading volume from multiple sources",
+    "status": "in_progress",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Research BSC ecosystem metrics - TVL, active addresses, transaction volume, DeFi protocols",
+    "status": "pending",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Analyze BNB burn mechanics - quarterly burns, burn history, deflationary impact",
+    "status": "pending",
+    "priority": "high",
+    "id": "3"
+  },
+  {
+    "content": "Examine correlation between BNB price and Binance exchange performance/volume",
+    "status": "pending",
+    "priority": "high",
+    "id": "4"
+  },
+  {
+    "content": "Collect recent news and developments affecting BNB and BSC ecosystem",
+    "status": "pending",
+    "priority": "medium",
+    "id": "5"
+  },
+  {
+    "content": "Perform technical analysis - price trends, support/resistance, indicators",
+    "status": "pending",
+    "priority": "medium",
+    "id": "6"
+  },
+  {
+    "content": "Assess regulatory risks and competitive landscape analysis",
+    "status": "pending",
+    "priority": "medium",
+    "id": "7"
+  },
+  {
+    "content": "Compile comprehensive analysis report with key insights and recommendations",
+    "status": "pending",
+    "priority": "low",
+    "id": "8"
+  }
+]

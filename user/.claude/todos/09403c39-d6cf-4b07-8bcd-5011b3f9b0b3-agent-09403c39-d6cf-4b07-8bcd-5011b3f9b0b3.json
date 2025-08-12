@@ -1,0 +1,38 @@
+[
+  {
+    "content": "Créer fichier prompts pour Scène 1",
+    "status": "completed",
+    "priority": "high",
+    "id": "10"
+  },
+  {
+    "content": "Créer fichier prompts pour Scène 2",
+    "status": "completed",
+    "priority": "high",
+    "id": "11"
+  },
+  {
+    "content": "Créer fichier prompts pour Scène 3",
+    "status": "completed",
+    "priority": "high",
+    "id": "12"
+  },
+  {
+    "content": "Créer fichier prompts pour Scène 4",
+    "status": "completed",
+    "priority": "high",
+    "id": "13"
+  },
+  {
+    "content": "Créer guide de continuité complet",
+    "status": "completed",
+    "priority": "high",
+    "id": "14"
+  },
+  {
+    "content": "Créer fichier de workflow production",
+    "status": "completed",
+    "priority": "high",
+    "id": "15"
+  }
+]
